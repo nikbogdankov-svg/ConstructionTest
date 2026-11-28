@@ -1,0 +1,6199 @@
+{
+  "canvas": {
+    "rootId": "c1",
+    "nodes": [
+      {
+        "id": "c1",
+        "parentId": null,
+        "order": 0,
+        "kind": "frame",
+        "name": "RootLayout",
+        "className": "",
+        "text": null,
+        "attrs": [
+          {
+            "name": "lang",
+            "value": "en"
+          },
+          {
+            "name": "suppressHydrationWarning",
+            "value": "true"
+          }
+        ],
+        "figmaId": null
+      },
+      {
+        "id": "c2",
+        "parentId": "c1",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "",
+        "text": null,
+        "attrs": [],
+        "figmaId": null
+      },
+      {
+        "id": "c3",
+        "parentId": "c2",
+        "order": 0,
+        "kind": "frame",
+        "name": "AppLayout",
+        "className": "min-h-dvh bg-background",
+        "text": null,
+        "attrs": [],
+        "figmaId": null
+      },
+      {
+        "id": "c4",
+        "parentId": "c3",
+        "order": 0,
+        "kind": "text",
+        "name": "Skip to content",
+        "className": "sr-only z-50 rounded-sm bg-accent px-4 py-3 text-style-label text-accent-foreground focus:not-sr-only focus:fixed focus:top-2 focus:left-2",
+        "text": "Skip to content",
+        "attrs": [
+          {
+            "name": "href",
+            "value": "#main"
+          }
+        ],
+        "figmaId": null,
+        "tag": "a"
+      },
+      {
+        "id": "c5",
+        "parentId": "c3",
+        "order": 1,
+        "kind": "frame",
+        "name": "Aside",
+        "className": "fixed inset-y-0 left-0 z-30 hidden w-sidebar border-r-2 border-border bg-surface lg:block",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "aside"
+      },
+      {
+        "id": "c6",
+        "parentId": "c5",
+        "order": 0,
+        "kind": "frame",
+        "name": "SidebarNav",
+        "className": "flex h-full flex-col",
+        "text": null,
+        "attrs": [],
+        "figmaId": null
+      },
+      {
+        "id": "c7",
+        "parentId": "c6",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex h-topbar shrink-0 items-center px-5",
+        "text": null,
+        "attrs": [],
+        "figmaId": null
+      },
+      {
+        "id": "c8",
+        "parentId": "c7",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "rounded-sm focus-visible:focus-ring",
+        "text": null,
+        "attrs": [
+          {
+            "name": "href",
+            "value": "/projects"
+          },
+          {
+            "name": "aria-label",
+            "value": "Plumb — all projects"
+          }
+        ],
+        "figmaId": null,
+        "tag": "a"
+      },
+      {
+        "id": "c9",
+        "parentId": "c8",
+        "order": 0,
+        "kind": "frame",
+        "name": "ProductLogo",
+        "className": "flex items-center gap-3",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c10",
+        "parentId": "c9",
+        "order": 0,
+        "kind": "icon",
+        "name": "LogoMark",
+        "className": "shrink-0 size-9",
+        "text": null,
+        "attrs": [
+          {
+            "name": "viewBox",
+            "value": "0 0 64 64"
+          },
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<rect width=\"64\" height=\"64\" rx=\"10\" class=\"fill-primary\"></rect><rect x=\"12\" y=\"46\" width=\"40\" height=\"6\" rx=\"1\" class=\"fill-primary-foreground\"></rect><rect x=\"19\" y=\"39\" width=\"26\" height=\"5\" rx=\"1\" class=\"fill-primary-foreground\"></rect><rect x=\"30.75\" y=\"11\" width=\"2.5\" height=\"15\" class=\"fill-primary-foreground\"></rect><rect x=\"25\" y=\"9\" width=\"14\" height=\"3\" rx=\"1\" class=\"fill-primary-foreground\"></rect><path d=\"M25 26h14l-7 11z\" class=\"fill-accent stroke-primary-foreground [stroke-width:0] dark:[stroke-width:1.5]\" stroke-linejoin=\"round\"></path>"
+      },
+      {
+        "id": "c11",
+        "parentId": "c9",
+        "order": 1,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex flex-col leading-none",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c12",
+        "parentId": "c11",
+        "order": 0,
+        "kind": "text",
+        "name": "Plumb",
+        "className": "font-display text-style-h3 leading-none font-bold text-foreground",
+        "text": "Plumb",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c13",
+        "parentId": "c11",
+        "order": 1,
+        "kind": "text",
+        "name": "by Plinthwork",
+        "className": "text-style-overline uppercase text-foreground-subtle",
+        "text": "by Plinthwork",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c14",
+        "parentId": "c6",
+        "order": 1,
+        "kind": "frame",
+        "name": "Nav",
+        "className": "flex flex-1 flex-col gap-6 overflow-y-auto px-3 py-4",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-label",
+            "value": "Main"
+          }
+        ],
+        "figmaId": null,
+        "tag": "nav"
+      },
+      {
+        "id": "c15",
+        "parentId": "c14",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex flex-col gap-1",
+        "text": null,
+        "attrs": [],
+        "figmaId": null
+      },
+      {
+        "id": "c16",
+        "parentId": "c15",
+        "order": 0,
+        "kind": "text",
+        "name": "This project",
+        "className": "px-3 pb-1 text-style-overline uppercase text-foreground-subtle",
+        "text": "This project",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "p"
+      },
+      {
+        "id": "c17",
+        "parentId": "c15",
+        "order": 1,
+        "kind": "frame",
+        "name": "List",
+        "className": "flex flex-col gap-1",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "ul"
+      },
+      {
+        "id": "c18",
+        "parentId": "c17",
+        "order": 0,
+        "kind": "frame",
+        "name": "List item (repeated)",
+        "className": "",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "li"
+      },
+      {
+        "id": "c19",
+        "parentId": "c18",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex min-h-control-md items-center gap-3 rounded-sm px-3 text-style-label transition-colors focus-visible:focus-ring [&_svg]:size-icon-md [&_svg]:shrink-0",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "a"
+      },
+      {
+        "id": "c20",
+        "parentId": "c19",
+        "order": 0,
+        "kind": "icon",
+        "name": "Icon: MessageSquareText",
+        "className": "w-[24px] h-[24px]",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\" />\n  <path d=\"M7 11h10\" />\n  <path d=\"M7 15h6\" />\n  <path d=\"M7 7h8\" /></g>"
+      },
+      {
+        "id": "c21",
+        "parentId": "c19",
+        "order": 1,
+        "kind": "text",
+        "name": "Chat",
+        "className": "",
+        "text": "Chat",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c22",
+        "parentId": "c17",
+        "order": 1,
+        "kind": "frame",
+        "name": "List item (repeated)",
+        "className": "",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "li"
+      },
+      {
+        "id": "c23",
+        "parentId": "c22",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex min-h-control-md items-center gap-3 rounded-sm px-3 text-style-label transition-colors focus-visible:focus-ring [&_svg]:size-icon-md [&_svg]:shrink-0",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "a"
+      },
+      {
+        "id": "c24",
+        "parentId": "c23",
+        "order": 0,
+        "kind": "icon",
+        "name": "Icon: Search",
+        "className": "w-[24px] h-[24px]",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m21 21-4.34-4.34\" />\n  <circle cx=\"11\" cy=\"11\" r=\"8\" /></g>"
+      },
+      {
+        "id": "c25",
+        "parentId": "c23",
+        "order": 1,
+        "kind": "text",
+        "name": "Search",
+        "className": "",
+        "text": "Search",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c26",
+        "parentId": "c17",
+        "order": 2,
+        "kind": "frame",
+        "name": "List item (repeated)",
+        "className": "",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "li"
+      },
+      {
+        "id": "c27",
+        "parentId": "c26",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex min-h-control-md items-center gap-3 rounded-sm px-3 text-style-label transition-colors focus-visible:focus-ring [&_svg]:size-icon-md [&_svg]:shrink-0",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "a"
+      },
+      {
+        "id": "c28",
+        "parentId": "c27",
+        "order": 0,
+        "kind": "icon",
+        "name": "Icon: FolderOpen",
+        "className": "w-[24px] h-[24px]",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2\" /></g>"
+      },
+      {
+        "id": "c29",
+        "parentId": "c27",
+        "order": 1,
+        "kind": "text",
+        "name": "Documents",
+        "className": "",
+        "text": "Documents",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c30",
+        "parentId": "c17",
+        "order": 3,
+        "kind": "frame",
+        "name": "List item (repeated)",
+        "className": "",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "li"
+      },
+      {
+        "id": "c31",
+        "parentId": "c30",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex min-h-control-md items-center gap-3 rounded-sm px-3 text-style-label transition-colors focus-visible:focus-ring [&_svg]:size-icon-md [&_svg]:shrink-0",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "a"
+      },
+      {
+        "id": "c32",
+        "parentId": "c31",
+        "order": 0,
+        "kind": "icon",
+        "name": "Icon: Brain",
+        "className": "w-[24px] h-[24px]",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 18V5\" />\n  <path d=\"M15 13a4.17 4.17 0 01-3-4 4.17 4.17 0 01-3 4\" />\n  <path d=\"M17.707 6.294A3 3 0 1012 5a3 3 0 10-5.707 1.294\" />\n  <path d=\"M17.996 5.125a4 4 0 012.526 5.77\" />\n  <path d=\"M18 18a4 4 0 002-7.465\" />\n  <path d=\"M19.967 17.482a4 4 0 11-7.967.517 4 4 0 11-7.967-.517\" />\n  <path d=\"M6 18a4 4 0 01-2-7.465\" />\n  <path d=\"M6.004 5.125a4 4 0 00-2.526 5.77\" /></g>"
+      },
+      {
+        "id": "c33",
+        "parentId": "c31",
+        "order": 1,
+        "kind": "text",
+        "name": "Memory",
+        "className": "",
+        "text": "Memory",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c34",
+        "parentId": "c14",
+        "order": 1,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex flex-col gap-1",
+        "text": null,
+        "attrs": [],
+        "figmaId": null
+      },
+      {
+        "id": "c35",
+        "parentId": "c34",
+        "order": 0,
+        "kind": "text",
+        "name": "Workspace",
+        "className": "px-3 pb-1 text-style-overline uppercase text-foreground-subtle",
+        "text": "Workspace",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "p"
+      },
+      {
+        "id": "c36",
+        "parentId": "c34",
+        "order": 1,
+        "kind": "frame",
+        "name": "List",
+        "className": "flex flex-col gap-1",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "ul"
+      },
+      {
+        "id": "c37",
+        "parentId": "c36",
+        "order": 0,
+        "kind": "frame",
+        "name": "List item (repeated)",
+        "className": "",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "li"
+      },
+      {
+        "id": "c38",
+        "parentId": "c37",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex min-h-control-md items-center gap-3 rounded-sm px-3 transition-colors focus-visible:focus-ring [&_svg]:size-icon-md [&_svg]:shrink-0 bg-primary-subtle text-primary-subtle-foreground shadow-[inset_4px_0_0_var(--color-primary)]",
+        "text": null,
+        "attrs": [
+          {
+            "name": "href",
+            "value": "/projects"
+          },
+          {
+            "name": "aria-current",
+            "value": "page"
+          }
+        ],
+        "figmaId": null,
+        "tag": "a"
+      },
+      {
+        "id": "c39",
+        "parentId": "c38",
+        "order": 0,
+        "kind": "icon",
+        "name": "Icon: LayoutGrid",
+        "className": "w-[24px] h-[24px]",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"7\" height=\"7\" x=\"3\" y=\"3\" rx=\"1\" />\n  <rect width=\"7\" height=\"7\" x=\"14\" y=\"3\" rx=\"1\" />\n  <rect width=\"7\" height=\"7\" x=\"14\" y=\"14\" rx=\"1\" />\n  <rect width=\"7\" height=\"7\" x=\"3\" y=\"14\" rx=\"1\" /></g>"
+      },
+      {
+        "id": "c40",
+        "parentId": "c38",
+        "order": 1,
+        "kind": "text",
+        "name": "All projects",
+        "className": "",
+        "text": "All projects",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c41",
+        "parentId": "c6",
+        "order": 2,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "shrink-0 border-t-2 border-border p-4",
+        "text": null,
+        "attrs": [],
+        "figmaId": null
+      },
+      {
+        "id": "c42",
+        "parentId": "c41",
+        "order": 0,
+        "kind": "frame",
+        "name": "MockModeBadge",
+        "className": "inline-flex w-fit shrink-0 items-center gap-1.5 whitespace-nowrap rounded-sm border-2 font-bold [&_svg]:shrink-0 border-transparent bg-warning-subtle h-6 px-1.5 text-style-caption [&_svg]:size-icon-xs mb-2",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c43",
+        "parentId": "c42",
+        "order": 0,
+        "kind": "icon",
+        "name": "Icon: FlaskConical",
+        "className": "w-[24px] h-[24px]",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2\" />\n  <path d=\"M6.453 15h11.094\" />\n  <path d=\"M8.5 2h7\" /></g>"
+      },
+      {
+        "id": "c44",
+        "parentId": "c42",
+        "order": 1,
+        "kind": "text",
+        "name": "Mock: Slow responses",
+        "className": "",
+        "text": "Mock: Slow responses",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c45",
+        "parentId": "c41",
+        "order": 1,
+        "kind": "text",
+        "name": "Demo data · nothing leaves …",
+        "className": "text-style-caption text-foreground-subtle",
+        "text": "Demo data · nothing leaves your browser",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "p"
+      },
+      {
+        "id": "c46",
+        "parentId": "c3",
+        "order": 2,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex min-h-dvh flex-col lg:pl-sidebar",
+        "text": null,
+        "attrs": [],
+        "figmaId": null
+      },
+      {
+        "id": "c47",
+        "parentId": "c46",
+        "order": 0,
+        "kind": "frame",
+        "name": "Header",
+        "className": "sticky top-0 z-20 flex h-topbar shrink-0 items-center gap-2 border-b-2 border-border bg-background/95 px-3 backdrop-blur sm:gap-3 sm:px-6",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "header"
+      },
+      {
+        "id": "c48",
+        "parentId": "c47",
+        "order": 0,
+        "kind": "button",
+        "name": "IconButton",
+        "className": "relative inline-flex shrink-0 items-center justify-center rounded-sm border-2 border-transparent transition-colors focus-visible:focus-ring disabled:pointer-events-none [&_svg]:pointer-events-none [&_svg]:shrink-0 bg-transparent text-foreground-muted hover:bg-surface-hover hover:text-foreground active:bg-surface-active disabled:text-foreground-disabled size-control-md [&_svg]:size-icon-md lg:hidden",
+        "text": "",
+        "attrs": [
+          {
+            "name": "aria-label",
+            "value": "Open navigation"
+          },
+          {
+            "name": "aria-busy",
+            "value": "false"
+          }
+        ],
+        "figmaId": null
+      },
+      {
+        "id": "c49",
+        "parentId": "c48",
+        "order": 0,
+        "kind": "icon",
+        "name": "Icon: Menu",
+        "className": "w-[24px] h-[24px]",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5h16\" />\n  <path d=\"M4 12h16\" />\n  <path d=\"M4 19h16\" /></g>"
+      },
+      {
+        "id": "c50",
+        "parentId": "c47",
+        "order": 1,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "min-w-0 flex-1",
+        "text": null,
+        "attrs": [],
+        "figmaId": null
+      },
+      {
+        "id": "c51",
+        "parentId": "c50",
+        "order": 0,
+        "kind": "button",
+        "name": "DropdownMenuTrigger",
+        "className": "flex min-h-control-md max-w-full min-w-0 items-center gap-3 rounded-sm border-2 border-border bg-surface pr-3 pl-1.5 text-left hover:border-border-strong focus-visible:focus-ring",
+        "text": "",
+        "attrs": [],
+        "figmaId": null
+      },
+      {
+        "id": "c52",
+        "parentId": "c51",
+        "order": 0,
+        "kind": "frame",
+        "name": "Avatar",
+        "className": "relative inline-flex shrink-0 items-center justify-center overflow-hidden font-bold select-none size-8 rounded-sm bg-primary text-primary-foreground",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c53",
+        "parentId": "c52",
+        "order": 0,
+        "kind": "text",
+        "name": "AvatarPrimitive.Fallback: ALD",
+        "className": "",
+        "text": "ALD",
+        "attrs": [
+          {
+            "name": "aria-label",
+            "value": "Aldermoor Court"
+          },
+          {
+            "name": "role",
+            "value": "img"
+          }
+        ],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c54",
+        "parentId": "c51",
+        "order": 1,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex min-w-0 flex-col leading-tight",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c55",
+        "parentId": "c54",
+        "order": 0,
+        "kind": "text",
+        "name": "Project",
+        "className": "text-style-overline uppercase text-foreground-subtle",
+        "text": "Project",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c56",
+        "parentId": "c54",
+        "order": 1,
+        "kind": "text",
+        "name": "Aldermoor Court",
+        "className": "truncate text-style-label",
+        "text": "Aldermoor Court",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c57",
+        "parentId": "c51",
+        "order": 2,
+        "kind": "icon",
+        "name": "Icon: ChevronsUpDown",
+        "className": "ml-1 size-icon-sm shrink-0 text-foreground-muted",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m7 15 5 5 5-5\" />\n  <path d=\"m7 9 5-5 5 5\" /></g>"
+      },
+      {
+        "id": "c58",
+        "parentId": "c51",
+        "order": 3,
+        "kind": "text",
+        "name": "Switch project",
+        "className": "sr-only",
+        "text": "Switch project",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c59",
+        "parentId": "c47",
+        "order": 2,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex shrink-0 items-center gap-1 sm:gap-2",
+        "text": null,
+        "attrs": [],
+        "figmaId": null
+      },
+      {
+        "id": "c60",
+        "parentId": "c59",
+        "order": 0,
+        "kind": "button",
+        "name": "IconButton",
+        "className": "relative inline-flex shrink-0 items-center justify-center rounded-sm border-2 border-transparent transition-colors focus-visible:focus-ring disabled:pointer-events-none [&_svg]:pointer-events-none [&_svg]:shrink-0 bg-transparent text-foreground-muted hover:bg-surface-hover hover:text-foreground active:bg-surface-active disabled:text-foreground-disabled size-control-md [&_svg]:size-icon-md",
+        "text": "",
+        "attrs": [
+          {
+            "name": "aria-label",
+            "value": "Change theme"
+          },
+          {
+            "name": "aria-busy",
+            "value": "false"
+          }
+        ],
+        "figmaId": null
+      },
+      {
+        "id": "c61",
+        "parentId": "c60",
+        "order": 0,
+        "kind": "icon",
+        "name": "Icon: Sun",
+        "className": "dark:hidden w-[24px] h-[24px]",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"4\" />\n  <path d=\"M12 2v2\" />\n  <path d=\"M12 20v2\" />\n  <path d=\"m4.93 4.93 1.41 1.41\" />\n  <path d=\"m17.66 17.66 1.41 1.41\" />\n  <path d=\"M2 12h2\" />\n  <path d=\"M20 12h2\" />\n  <path d=\"m6.34 17.66-1.41 1.41\" />\n  <path d=\"m19.07 4.93-1.41 1.41\" /></g>"
+      },
+      {
+        "id": "c62",
+        "parentId": "c60",
+        "order": 1,
+        "kind": "icon",
+        "name": "Icon: Moon",
+        "className": "hidden dark:block w-[24px] h-[24px]",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401\" /></g>"
+      },
+      {
+        "id": "c63",
+        "parentId": "c59",
+        "order": 1,
+        "kind": "button",
+        "name": "DropdownMenuTrigger",
+        "className": "flex min-h-control-md items-center gap-2 rounded-sm px-1.5 hover:bg-surface-hover focus-visible:focus-ring",
+        "text": "",
+        "attrs": [],
+        "figmaId": null
+      },
+      {
+        "id": "c64",
+        "parentId": "c63",
+        "order": 0,
+        "kind": "frame",
+        "name": "Avatar",
+        "className": "relative inline-flex shrink-0 items-center justify-center overflow-hidden font-bold select-none size-10 rounded-full bg-primary text-primary-foreground",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c65",
+        "parentId": "c64",
+        "order": 0,
+        "kind": "text",
+        "name": "AvatarPrimitive.Fallback: DW",
+        "className": "",
+        "text": "DW",
+        "attrs": [
+          {
+            "name": "aria-label",
+            "value": "Dana Whitlock"
+          },
+          {
+            "name": "role",
+            "value": "img"
+          }
+        ],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c66",
+        "parentId": "c63",
+        "order": 1,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "hidden flex-col items-start leading-tight xl:flex",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c67",
+        "parentId": "c66",
+        "order": 0,
+        "kind": "text",
+        "name": "Dana Whitlock",
+        "className": "text-style-label",
+        "text": "Dana Whitlock",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c68",
+        "parentId": "c66",
+        "order": 1,
+        "kind": "text",
+        "name": "Site manager · Halvern Build",
+        "className": "text-style-caption text-foreground-subtle",
+        "text": "Site manager · Halvern Build",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c69",
+        "parentId": "c63",
+        "order": 2,
+        "kind": "icon",
+        "name": "Icon: ChevronDown",
+        "className": "hidden size-icon-sm text-foreground-muted xl:block",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m6 9 6 6 6-6\" /></g>"
+      },
+      {
+        "id": "c70",
+        "parentId": "c63",
+        "order": 3,
+        "kind": "text",
+        "name": "Account menu for Dana Whitl…",
+        "className": "sr-only xl:hidden",
+        "text": "Account menu for Dana Whitlock",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span"
+      },
+      {
+        "id": "c71",
+        "parentId": "c46",
+        "order": 1,
+        "kind": "frame",
+        "name": "Main",
+        "className": "flex-1 px-4 py-6 outline-none sm:px-6 lg:px-10 lg:py-8",
+        "text": null,
+        "attrs": [
+          {
+            "name": "id",
+            "value": "main"
+          },
+          {
+            "name": "tabIndex",
+            "value": "-1"
+          }
+        ],
+        "figmaId": null,
+        "tag": "main"
+      },
+      {
+        "id": "c72",
+        "parentId": "c71",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "mx-auto w-full max-w-content",
+        "text": null,
+        "attrs": [],
+        "figmaId": null
+      },
+      {
+        "id": "c73",
+        "parentId": "c72",
+        "order": 0,
+        "kind": "frame",
+        "name": "ProjectsList",
+        "className": "flex flex-col gap-6",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "usesComponent": {
+          "name": "ProjectsList",
+          "path": "components/constructiontest/features/projects/projects-list.tsx",
+          "part": true,
+          "file": "components/constructiontest/app/(app)/projects/page.tsx",
+          "at": 213,
+          "props": [],
+          "cantDetach": "It can't be detached: it uses useMockQuery."
+        }
+      },
+      {
+        "id": "c74",
+        "parentId": "c73",
+        "order": 0,
+        "kind": "frame",
+        "name": "PageHeader",
+        "className": "flex flex-col gap-3 pb-6 rule-ticks",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "header",
+        "usesComponent": {
+          "name": "PageHeader",
+          "path": "components/constructiontest/components/ui/page-header.tsx",
+          "workspaceId": "ws_7516a0e0991b",
+          "file": "components/constructiontest/features/projects/projects-list.tsx",
+          "at": 975,
+          "props": [
+            {
+              "name": "title",
+              "value": "Projects",
+              "set": true
+            },
+            {
+              "name": "description",
+              "value": "Pick a project to ask questions about its documents, decisions and deadlines.",
+              "set": true
+            },
+            {
+              "name": "eyebrow",
+              "value": "Halvern Build",
+              "set": true
+            },
+            {
+              "name": "actions",
+              "value": ""
+            },
+            {
+              "name": "breadcrumbs",
+              "value": ""
+            }
+          ],
+          "cantDetach": "It can't be detached: it passes the rest of its props on."
+        },
+        "fromComponent": true
+      },
+      {
+        "id": "c75",
+        "parentId": "c74",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex flex-col gap-4 md:flex-row md:items-end md:justify-between",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c76",
+        "parentId": "c75",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex min-w-0 flex-col gap-1",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c77",
+        "parentId": "c76",
+        "order": 0,
+        "kind": "text",
+        "name": "Halvern Build",
+        "className": "text-style-overline uppercase text-primary",
+        "text": "Halvern Build",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "p",
+        "fromComponent": true
+      },
+      {
+        "id": "c78",
+        "parentId": "c76",
+        "order": 1,
+        "kind": "text",
+        "name": "Heading",
+        "className": "font-display text-style-h2 text-balance text-foreground md:text-style-h1",
+        "text": "Projects",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "h1",
+        "fromComponent": true
+      },
+      {
+        "id": "c79",
+        "parentId": "c76",
+        "order": 2,
+        "kind": "text",
+        "name": "Pick a project to ask quest…",
+        "className": "max-w-prose text-style-body text-foreground-muted",
+        "text": "Pick a project to ask questions about its documents, decisions and deadlines.",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "p",
+        "fromComponent": true
+      },
+      {
+        "id": "c80",
+        "parentId": "c73",
+        "order": 1,
+        "kind": "frame",
+        "name": "List",
+        "className": "grid gap-4 md:grid-cols-2 xl:grid-cols-3",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "ul",
+        "fromComponent": true
+      },
+      {
+        "id": "c81",
+        "parentId": "c80",
+        "order": 0,
+        "kind": "frame",
+        "name": "List item (repeated)",
+        "className": "flex",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "li",
+        "fromComponent": true
+      },
+      {
+        "id": "c82",
+        "parentId": "c81",
+        "order": 0,
+        "kind": "frame",
+        "name": "ProjectCard",
+        "className": "flex flex-col border-2 text-foreground border-border bg-surface shadow-xs cursor-pointer transition-[border-color,box-shadow,background-color] hover:border-border-strong hover:shadow-sm active:bg-surface-hover focus-visible:focus-ring group/card w-full gap-4 rounded-none p-5",
+        "text": null,
+        "attrs": [
+          {
+            "name": "href",
+            "value": "/projects/prj-aldermoor/documents"
+          },
+          {
+            "name": "data-padding",
+            "value": "md"
+          }
+        ],
+        "figmaId": null,
+        "tag": "a",
+        "fromComponent": true
+      },
+      {
+        "id": "c83",
+        "parentId": "c82",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex items-start gap-3",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c84",
+        "parentId": "c83",
+        "order": 0,
+        "kind": "frame",
+        "name": "Avatar",
+        "className": "relative inline-flex shrink-0 items-center justify-center overflow-hidden font-bold select-none size-12 rounded-sm bg-primary text-primary-foreground",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "usesComponent": {
+          "name": "Avatar",
+          "path": "components/constructiontest/components/ui/avatar.tsx",
+          "workspaceId": "ws_242c5f00d7bb",
+          "file": "components/constructiontest/features/projects/projects-list.tsx",
+          "at": 3113,
+          "props": [
+            {
+              "name": "name",
+              "value": null,
+              "set": true
+            },
+            {
+              "name": "src",
+              "value": ""
+            },
+            {
+              "name": "size",
+              "value": "lg",
+              "set": true
+            },
+            {
+              "name": "shape",
+              "value": "square",
+              "set": true
+            },
+            {
+              "name": "tone",
+              "value": null,
+              "set": true
+            },
+            {
+              "name": "initials",
+              "value": null,
+              "set": true
+            }
+          ],
+          "cantDetach": "It can't be detached: it uses “avatarVariants”, written in its file."
+        },
+        "fromComponent": true
+      },
+      {
+        "id": "c85",
+        "parentId": "c84",
+        "order": 0,
+        "kind": "text",
+        "name": "AvatarPrimitive.Fallback: ALD",
+        "className": "",
+        "text": "ALD",
+        "attrs": [
+          {
+            "name": "aria-label",
+            "value": "Aldermoor Court"
+          },
+          {
+            "name": "role",
+            "value": "img"
+          }
+        ],
+        "figmaId": null,
+        "tag": "span",
+        "fromComponent": true
+      },
+      {
+        "id": "c86",
+        "parentId": "c83",
+        "order": 1,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex min-w-0 flex-1 flex-col gap-1",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c87",
+        "parentId": "c86",
+        "order": 0,
+        "kind": "text",
+        "name": "Heading",
+        "className": "font-display text-style-h3 text-foreground",
+        "text": "Aldermoor Court",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "h2",
+        "fromComponent": true
+      },
+      {
+        "id": "c88",
+        "parentId": "c86",
+        "order": 1,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex flex-wrap items-center gap-2",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c89",
+        "parentId": "c88",
+        "order": 0,
+        "kind": "frame",
+        "name": "Badge",
+        "className": "inline-flex w-fit shrink-0 items-center gap-1.5 whitespace-nowrap rounded-sm border-2 font-bold [&_svg]:shrink-0 border-transparent bg-success-subtle h-6 px-1.5 text-style-caption [&_svg]:size-icon-xs",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "usesComponent": {
+          "name": "Badge",
+          "path": "components/constructiontest/components/ui/badge.tsx",
+          "workspaceId": "ws_7f4f657252fa",
+          "file": "components/constructiontest/features/projects/projects-list.tsx",
+          "at": 3441,
+          "props": [
+            {
+              "name": "tone",
+              "value": null,
+              "set": true
+            },
+            {
+              "name": "size",
+              "value": "sm",
+              "set": true
+            },
+            {
+              "name": "dot",
+              "value": "true",
+              "set": true
+            }
+          ],
+          "cantDetach": "It can't be detached: it passes the rest of its props on."
+        },
+        "fromComponent": true
+      },
+      {
+        "id": "c90",
+        "parentId": "c89",
+        "order": 0,
+        "kind": "box",
+        "name": "Box",
+        "className": "size-2 rounded-full bg-success",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          }
+        ],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c91",
+        "parentId": "c89",
+        "order": 1,
+        "kind": "text",
+        "name": "Active",
+        "className": "",
+        "text": "Active",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "fromComponent": true
+      },
+      {
+        "id": "c92",
+        "parentId": "c88",
+        "order": 1,
+        "kind": "text",
+        "name": "Superstructure & envelope",
+        "className": "text-style-body-sm text-foreground-muted",
+        "text": "Superstructure & envelope",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "fromComponent": true
+      },
+      {
+        "id": "c93",
+        "parentId": "c83",
+        "order": 2,
+        "kind": "icon",
+        "name": "Icon: ArrowRight",
+        "className": "mt-1 size-icon-md shrink-0 text-foreground-subtle",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14\" />\n  <path d=\"m12 5 7 7-7 7\" /></g>",
+        "fromComponent": true
+      },
+      {
+        "id": "c94",
+        "parentId": "c82",
+        "order": 1,
+        "kind": "text",
+        "name": "Six-storey residential buil…",
+        "className": "line-clamp-2 text-style-body text-foreground-muted",
+        "text": "Six-storey residential building with 48 apartments above a one-level underground car park (62 spaces) on a reinforced concrete raft. In-situ concrete frame, brick slip rainscreen facade and aluminium windows.",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "p",
+        "fromComponent": true
+      },
+      {
+        "id": "c95",
+        "parentId": "c82",
+        "order": 2,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "mt-auto grid gap-1.5 border-t-2 border-border pt-4 text-style-body-sm text-foreground-muted",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dl",
+        "fromComponent": true
+      },
+      {
+        "id": "c96",
+        "parentId": "c95",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex items-center gap-2",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c97",
+        "parentId": "c96",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dt",
+        "fromComponent": true
+      },
+      {
+        "id": "c98",
+        "parentId": "c97",
+        "order": 0,
+        "kind": "icon",
+        "name": "Icon: MapPin",
+        "className": "size-icon-sm",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\" />\n  <circle cx=\"12\" cy=\"10\" r=\"3\" /></g>",
+        "fromComponent": true
+      },
+      {
+        "id": "c99",
+        "parentId": "c97",
+        "order": 1,
+        "kind": "text",
+        "name": "Address",
+        "className": "sr-only",
+        "text": "Address",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "fromComponent": true
+      },
+      {
+        "id": "c100",
+        "parentId": "c96",
+        "order": 1,
+        "kind": "text",
+        "name": "14 Aldermoor Road, Eastbrook",
+        "className": "truncate",
+        "text": "14 Aldermoor Road, Eastbrook",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dd",
+        "fromComponent": true
+      },
+      {
+        "id": "c101",
+        "parentId": "c95",
+        "order": 1,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex items-center gap-2",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c102",
+        "parentId": "c101",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dt",
+        "fromComponent": true
+      },
+      {
+        "id": "c103",
+        "parentId": "c102",
+        "order": 0,
+        "kind": "icon",
+        "name": "Icon: FileStack",
+        "className": "size-icon-sm",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M11 21a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1\" />\n  <path d=\"M16 16a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1\" />\n  <path d=\"M21 6a2 2 0 0 0-.586-1.414l-2-2A2 2 0 0 0 17 2h-3a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1z\" /></g>",
+        "fromComponent": true
+      },
+      {
+        "id": "c104",
+        "parentId": "c102",
+        "order": 1,
+        "kind": "text",
+        "name": "Documents",
+        "className": "sr-only",
+        "text": "Documents",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "fromComponent": true
+      },
+      {
+        "id": "c105",
+        "parentId": "c101",
+        "order": 1,
+        "kind": "text",
+        "name": "30 documents · updated Just…",
+        "className": "",
+        "text": "30 documents · updated Just now",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dd",
+        "fromComponent": true
+      },
+      {
+        "id": "c106",
+        "parentId": "c95",
+        "order": 2,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex items-center gap-2",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c107",
+        "parentId": "c106",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dt",
+        "fromComponent": true
+      },
+      {
+        "id": "c108",
+        "parentId": "c107",
+        "order": 0,
+        "kind": "icon",
+        "name": "Icon: CalendarClock",
+        "className": "size-icon-sm",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16 2v3\" />\n  <path d=\"M17 15.5v1.7l1 .625\" />\n  <path d=\"M21 8.936V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.935\" />\n  <path d=\"M3 9h9.873\" />\n  <path d=\"M8 2v3\" />\n  <circle cx=\"17\" cy=\"17\" r=\"5\" /></g>",
+        "fromComponent": true
+      },
+      {
+        "id": "c109",
+        "parentId": "c107",
+        "order": 1,
+        "kind": "text",
+        "name": "Planned completion",
+        "className": "sr-only",
+        "text": "Planned completion",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "fromComponent": true
+      },
+      {
+        "id": "c110",
+        "parentId": "c106",
+        "order": 1,
+        "kind": "text",
+        "name": "Completion 29 Jun 2027",
+        "className": "",
+        "text": "Completion 29 Jun 2027",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dd",
+        "fromComponent": true
+      },
+      {
+        "id": "c111",
+        "parentId": "c80",
+        "order": 1,
+        "kind": "frame",
+        "name": "List item (repeated)",
+        "className": "flex",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "li",
+        "fromComponent": true
+      },
+      {
+        "id": "c112",
+        "parentId": "c111",
+        "order": 0,
+        "kind": "frame",
+        "name": "ProjectCard",
+        "className": "flex flex-col border-2 text-foreground border-border bg-surface shadow-xs cursor-pointer transition-[border-color,box-shadow,background-color] hover:border-border-strong hover:shadow-sm active:bg-surface-hover focus-visible:focus-ring group/card w-full gap-4 rounded-none p-5",
+        "text": null,
+        "attrs": [
+          {
+            "name": "href",
+            "value": "/projects/prj-kestrel/documents"
+          },
+          {
+            "name": "data-padding",
+            "value": "md"
+          }
+        ],
+        "figmaId": null,
+        "tag": "a",
+        "fromComponent": true
+      },
+      {
+        "id": "c113",
+        "parentId": "c112",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex items-start gap-3",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c114",
+        "parentId": "c113",
+        "order": 0,
+        "kind": "frame",
+        "name": "Avatar",
+        "className": "relative inline-flex shrink-0 items-center justify-center overflow-hidden font-bold select-none size-12 rounded-sm bg-accent text-accent-foreground",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "usesComponent": {
+          "name": "Avatar",
+          "path": "components/constructiontest/components/ui/avatar.tsx",
+          "workspaceId": "ws_242c5f00d7bb",
+          "file": "components/constructiontest/features/projects/projects-list.tsx",
+          "at": 3113,
+          "props": [
+            {
+              "name": "name",
+              "value": null,
+              "set": true
+            },
+            {
+              "name": "src",
+              "value": ""
+            },
+            {
+              "name": "size",
+              "value": "lg",
+              "set": true
+            },
+            {
+              "name": "shape",
+              "value": "square",
+              "set": true
+            },
+            {
+              "name": "tone",
+              "value": null,
+              "set": true
+            },
+            {
+              "name": "initials",
+              "value": null,
+              "set": true
+            }
+          ],
+          "cantDetach": "It can't be detached: it uses “avatarVariants”, written in its file."
+        },
+        "fromComponent": true
+      },
+      {
+        "id": "c115",
+        "parentId": "c114",
+        "order": 0,
+        "kind": "text",
+        "name": "AvatarPrimitive.Fallback: KES",
+        "className": "",
+        "text": "KES",
+        "attrs": [
+          {
+            "name": "aria-label",
+            "value": "Kestrel Lane Townhouses"
+          },
+          {
+            "name": "role",
+            "value": "img"
+          }
+        ],
+        "figmaId": null,
+        "tag": "span",
+        "fromComponent": true
+      },
+      {
+        "id": "c116",
+        "parentId": "c113",
+        "order": 1,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex min-w-0 flex-1 flex-col gap-1",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c117",
+        "parentId": "c116",
+        "order": 0,
+        "kind": "text",
+        "name": "Heading",
+        "className": "font-display text-style-h3 text-foreground",
+        "text": "Kestrel Lane Townhouses",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "h2",
+        "fromComponent": true
+      },
+      {
+        "id": "c118",
+        "parentId": "c116",
+        "order": 1,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex flex-wrap items-center gap-2",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c119",
+        "parentId": "c118",
+        "order": 0,
+        "kind": "frame",
+        "name": "Badge",
+        "className": "inline-flex w-fit shrink-0 items-center gap-1.5 whitespace-nowrap rounded-sm border-2 font-bold [&_svg]:shrink-0 border-transparent bg-success-subtle h-6 px-1.5 text-style-caption [&_svg]:size-icon-xs",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "usesComponent": {
+          "name": "Badge",
+          "path": "components/constructiontest/components/ui/badge.tsx",
+          "workspaceId": "ws_7f4f657252fa",
+          "file": "components/constructiontest/features/projects/projects-list.tsx",
+          "at": 3441,
+          "props": [
+            {
+              "name": "tone",
+              "value": null,
+              "set": true
+            },
+            {
+              "name": "size",
+              "value": "sm",
+              "set": true
+            },
+            {
+              "name": "dot",
+              "value": "true",
+              "set": true
+            }
+          ],
+          "cantDetach": "It can't be detached: it passes the rest of its props on."
+        },
+        "fromComponent": true
+      },
+      {
+        "id": "c120",
+        "parentId": "c119",
+        "order": 0,
+        "kind": "box",
+        "name": "Box",
+        "className": "size-2 rounded-full bg-success",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          }
+        ],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c121",
+        "parentId": "c119",
+        "order": 1,
+        "kind": "text",
+        "name": "Active",
+        "className": "",
+        "text": "Active",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "fromComponent": true
+      },
+      {
+        "id": "c122",
+        "parentId": "c118",
+        "order": 1,
+        "kind": "text",
+        "name": "Fit-out",
+        "className": "text-style-body-sm text-foreground-muted",
+        "text": "Fit-out",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "fromComponent": true
+      },
+      {
+        "id": "c123",
+        "parentId": "c113",
+        "order": 2,
+        "kind": "icon",
+        "name": "Icon: ArrowRight",
+        "className": "mt-1 size-icon-md shrink-0 text-foreground-subtle",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14\" />\n  <path d=\"m12 5 7 7-7 7\" /></g>",
+        "fromComponent": true
+      },
+      {
+        "id": "c124",
+        "parentId": "c112",
+        "order": 1,
+        "kind": "text",
+        "name": "Eight two-storey, three-bed…",
+        "className": "line-clamp-2 text-style-body text-foreground-muted",
+        "text": "Eight two-storey, three-bedroom timber-frame townhouses with private gardens, MVHR and individual air source heat pumps.",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "p",
+        "fromComponent": true
+      },
+      {
+        "id": "c125",
+        "parentId": "c112",
+        "order": 2,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "mt-auto grid gap-1.5 border-t-2 border-border pt-4 text-style-body-sm text-foreground-muted",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dl",
+        "fromComponent": true
+      },
+      {
+        "id": "c126",
+        "parentId": "c125",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex items-center gap-2",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c127",
+        "parentId": "c126",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dt",
+        "fromComponent": true
+      },
+      {
+        "id": "c128",
+        "parentId": "c127",
+        "order": 0,
+        "kind": "icon",
+        "name": "Icon: MapPin",
+        "className": "size-icon-sm",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\" />\n  <circle cx=\"12\" cy=\"10\" r=\"3\" /></g>",
+        "fromComponent": true
+      },
+      {
+        "id": "c129",
+        "parentId": "c127",
+        "order": 1,
+        "kind": "text",
+        "name": "Address",
+        "className": "sr-only",
+        "text": "Address",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "fromComponent": true
+      },
+      {
+        "id": "c130",
+        "parentId": "c126",
+        "order": 1,
+        "kind": "text",
+        "name": "Plots 1–8, Kestrel Lane, Ea…",
+        "className": "truncate",
+        "text": "Plots 1–8, Kestrel Lane, Eastbrook",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dd",
+        "fromComponent": true
+      },
+      {
+        "id": "c131",
+        "parentId": "c125",
+        "order": 1,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex items-center gap-2",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c132",
+        "parentId": "c131",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dt",
+        "fromComponent": true
+      },
+      {
+        "id": "c133",
+        "parentId": "c132",
+        "order": 0,
+        "kind": "icon",
+        "name": "Icon: FileStack",
+        "className": "size-icon-sm",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M11 21a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1\" />\n  <path d=\"M16 16a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1\" />\n  <path d=\"M21 6a2 2 0 0 0-.586-1.414l-2-2A2 2 0 0 0 17 2h-3a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1z\" /></g>",
+        "fromComponent": true
+      },
+      {
+        "id": "c134",
+        "parentId": "c132",
+        "order": 1,
+        "kind": "text",
+        "name": "Documents",
+        "className": "sr-only",
+        "text": "Documents",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "fromComponent": true
+      },
+      {
+        "id": "c135",
+        "parentId": "c131",
+        "order": 1,
+        "kind": "text",
+        "name": "0 documents",
+        "className": "",
+        "text": "0 documents",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dd",
+        "fromComponent": true
+      },
+      {
+        "id": "c136",
+        "parentId": "c125",
+        "order": 2,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex items-center gap-2",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c137",
+        "parentId": "c136",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dt",
+        "fromComponent": true
+      },
+      {
+        "id": "c138",
+        "parentId": "c137",
+        "order": 0,
+        "kind": "icon",
+        "name": "Icon: CalendarClock",
+        "className": "size-icon-sm",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16 2v3\" />\n  <path d=\"M17 15.5v1.7l1 .625\" />\n  <path d=\"M21 8.936V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.935\" />\n  <path d=\"M3 9h9.873\" />\n  <path d=\"M8 2v3\" />\n  <circle cx=\"17\" cy=\"17\" r=\"5\" /></g>",
+        "fromComponent": true
+      },
+      {
+        "id": "c139",
+        "parentId": "c137",
+        "order": 1,
+        "kind": "text",
+        "name": "Planned completion",
+        "className": "sr-only",
+        "text": "Planned completion",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "fromComponent": true
+      },
+      {
+        "id": "c140",
+        "parentId": "c136",
+        "order": 1,
+        "kind": "text",
+        "name": "Completion 25 Feb 2027",
+        "className": "",
+        "text": "Completion 25 Feb 2027",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dd",
+        "fromComponent": true
+      },
+      {
+        "id": "c141",
+        "parentId": "c80",
+        "order": 2,
+        "kind": "frame",
+        "name": "List item (repeated)",
+        "className": "flex",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "li",
+        "fromComponent": true
+      },
+      {
+        "id": "c142",
+        "parentId": "c141",
+        "order": 0,
+        "kind": "frame",
+        "name": "ProjectCard",
+        "className": "flex flex-col border-2 text-foreground border-border bg-surface shadow-xs cursor-pointer transition-[border-color,box-shadow,background-color] hover:border-border-strong hover:shadow-sm active:bg-surface-hover focus-visible:focus-ring group/card w-full gap-4 rounded-none p-5",
+        "text": null,
+        "attrs": [
+          {
+            "name": "href",
+            "value": "/projects/prj-harbour/documents"
+          },
+          {
+            "name": "data-padding",
+            "value": "md"
+          }
+        ],
+        "figmaId": null,
+        "tag": "a",
+        "fromComponent": true
+      },
+      {
+        "id": "c143",
+        "parentId": "c142",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex items-start gap-3",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c144",
+        "parentId": "c143",
+        "order": 0,
+        "kind": "frame",
+        "name": "Avatar",
+        "className": "relative inline-flex shrink-0 items-center justify-center overflow-hidden font-bold select-none size-12 rounded-sm bg-info-subtle text-info-subtle-foreground",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "usesComponent": {
+          "name": "Avatar",
+          "path": "components/constructiontest/components/ui/avatar.tsx",
+          "workspaceId": "ws_242c5f00d7bb",
+          "file": "components/constructiontest/features/projects/projects-list.tsx",
+          "at": 3113,
+          "props": [
+            {
+              "name": "name",
+              "value": null,
+              "set": true
+            },
+            {
+              "name": "src",
+              "value": ""
+            },
+            {
+              "name": "size",
+              "value": "lg",
+              "set": true
+            },
+            {
+              "name": "shape",
+              "value": "square",
+              "set": true
+            },
+            {
+              "name": "tone",
+              "value": null,
+              "set": true
+            },
+            {
+              "name": "initials",
+              "value": null,
+              "set": true
+            }
+          ],
+          "cantDetach": "It can't be detached: it uses “avatarVariants”, written in its file."
+        },
+        "fromComponent": true
+      },
+      {
+        "id": "c145",
+        "parentId": "c144",
+        "order": 0,
+        "kind": "text",
+        "name": "AvatarPrimitive.Fallback: HBY",
+        "className": "",
+        "text": "HBY",
+        "attrs": [
+          {
+            "name": "aria-label",
+            "value": "Harbour Yard Offices"
+          },
+          {
+            "name": "role",
+            "value": "img"
+          }
+        ],
+        "figmaId": null,
+        "tag": "span",
+        "fromComponent": true
+      },
+      {
+        "id": "c146",
+        "parentId": "c143",
+        "order": 1,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex min-w-0 flex-1 flex-col gap-1",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c147",
+        "parentId": "c146",
+        "order": 0,
+        "kind": "text",
+        "name": "Heading",
+        "className": "font-display text-style-h3 text-foreground",
+        "text": "Harbour Yard Offices",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "h2",
+        "fromComponent": true
+      },
+      {
+        "id": "c148",
+        "parentId": "c146",
+        "order": 1,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex flex-wrap items-center gap-2",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c149",
+        "parentId": "c148",
+        "order": 0,
+        "kind": "frame",
+        "name": "Badge",
+        "className": "inline-flex w-fit shrink-0 items-center gap-1.5 whitespace-nowrap rounded-sm border-2 font-bold [&_svg]:shrink-0 border-transparent bg-info-subtle h-6 px-1.5 text-style-caption [&_svg]:size-icon-xs",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "usesComponent": {
+          "name": "Badge",
+          "path": "components/constructiontest/components/ui/badge.tsx",
+          "workspaceId": "ws_7f4f657252fa",
+          "file": "components/constructiontest/features/projects/projects-list.tsx",
+          "at": 3441,
+          "props": [
+            {
+              "name": "tone",
+              "value": null,
+              "set": true
+            },
+            {
+              "name": "size",
+              "value": "sm",
+              "set": true
+            },
+            {
+              "name": "dot",
+              "value": "true",
+              "set": true
+            }
+          ],
+          "cantDetach": "It can't be detached: it passes the rest of its props on."
+        },
+        "fromComponent": true
+      },
+      {
+        "id": "c150",
+        "parentId": "c149",
+        "order": 0,
+        "kind": "box",
+        "name": "Box",
+        "className": "size-2 rounded-full bg-info",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          }
+        ],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c151",
+        "parentId": "c149",
+        "order": 1,
+        "kind": "text",
+        "name": "Planning",
+        "className": "",
+        "text": "Planning",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "fromComponent": true
+      },
+      {
+        "id": "c152",
+        "parentId": "c148",
+        "order": 1,
+        "kind": "text",
+        "name": "Planning & design",
+        "className": "text-style-body-sm text-foreground-muted",
+        "text": "Planning & design",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "fromComponent": true
+      },
+      {
+        "id": "c153",
+        "parentId": "c143",
+        "order": 2,
+        "kind": "icon",
+        "name": "Icon: ArrowRight",
+        "className": "mt-1 size-icon-md shrink-0 text-foreground-subtle",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14\" />\n  <path d=\"m12 5 7 7-7 7\" /></g>",
+        "fromComponent": true
+      },
+      {
+        "id": "c154",
+        "parentId": "c142",
+        "order": 1,
+        "kind": "text",
+        "name": "Four-storey office building…",
+        "className": "line-clamp-2 text-style-body text-foreground-muted",
+        "text": "Four-storey office building of approximately 5,200 m² with ground floor retail, currently at planning and design stage.",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "p",
+        "fromComponent": true
+      },
+      {
+        "id": "c155",
+        "parentId": "c142",
+        "order": 2,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "mt-auto grid gap-1.5 border-t-2 border-border pt-4 text-style-body-sm text-foreground-muted",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dl",
+        "fromComponent": true
+      },
+      {
+        "id": "c156",
+        "parentId": "c155",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex items-center gap-2",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c157",
+        "parentId": "c156",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dt",
+        "fromComponent": true
+      },
+      {
+        "id": "c158",
+        "parentId": "c157",
+        "order": 0,
+        "kind": "icon",
+        "name": "Icon: MapPin",
+        "className": "size-icon-sm",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\" />\n  <circle cx=\"12\" cy=\"10\" r=\"3\" /></g>",
+        "fromComponent": true
+      },
+      {
+        "id": "c159",
+        "parentId": "c157",
+        "order": 1,
+        "kind": "text",
+        "name": "Address",
+        "className": "sr-only",
+        "text": "Address",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "fromComponent": true
+      },
+      {
+        "id": "c160",
+        "parentId": "c156",
+        "order": 1,
+        "kind": "text",
+        "name": "2 Harbour Yard, Eastbrook",
+        "className": "truncate",
+        "text": "2 Harbour Yard, Eastbrook",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dd",
+        "fromComponent": true
+      },
+      {
+        "id": "c161",
+        "parentId": "c155",
+        "order": 1,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex items-center gap-2",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c162",
+        "parentId": "c161",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dt",
+        "fromComponent": true
+      },
+      {
+        "id": "c163",
+        "parentId": "c162",
+        "order": 0,
+        "kind": "icon",
+        "name": "Icon: FileStack",
+        "className": "size-icon-sm",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M11 21a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1\" />\n  <path d=\"M16 16a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1\" />\n  <path d=\"M21 6a2 2 0 0 0-.586-1.414l-2-2A2 2 0 0 0 17 2h-3a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1z\" /></g>",
+        "fromComponent": true
+      },
+      {
+        "id": "c164",
+        "parentId": "c162",
+        "order": 1,
+        "kind": "text",
+        "name": "Documents",
+        "className": "sr-only",
+        "text": "Documents",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "fromComponent": true
+      },
+      {
+        "id": "c165",
+        "parentId": "c161",
+        "order": 1,
+        "kind": "text",
+        "name": "0 documents",
+        "className": "",
+        "text": "0 documents",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dd",
+        "fromComponent": true
+      },
+      {
+        "id": "c166",
+        "parentId": "c155",
+        "order": 2,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "flex items-center gap-2",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "fromComponent": true
+      },
+      {
+        "id": "c167",
+        "parentId": "c166",
+        "order": 0,
+        "kind": "frame",
+        "name": "Frame",
+        "className": "",
+        "text": null,
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dt",
+        "fromComponent": true
+      },
+      {
+        "id": "c168",
+        "parentId": "c167",
+        "order": 0,
+        "kind": "icon",
+        "name": "Icon: CalendarClock",
+        "className": "size-icon-sm",
+        "text": null,
+        "attrs": [
+          {
+            "name": "aria-hidden",
+            "value": "true"
+          },
+          {
+            "name": "viewBox",
+            "value": "0 0 24 24"
+          }
+        ],
+        "figmaId": null,
+        "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16 2v3\" />\n  <path d=\"M17 15.5v1.7l1 .625\" />\n  <path d=\"M21 8.936V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.935\" />\n  <path d=\"M3 9h9.873\" />\n  <path d=\"M8 2v3\" />\n  <circle cx=\"17\" cy=\"17\" r=\"5\" /></g>",
+        "fromComponent": true
+      },
+      {
+        "id": "c169",
+        "parentId": "c167",
+        "order": 1,
+        "kind": "text",
+        "name": "Planned completion",
+        "className": "sr-only",
+        "text": "Planned completion",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "span",
+        "fromComponent": true
+      },
+      {
+        "id": "c170",
+        "parentId": "c166",
+        "order": 1,
+        "kind": "text",
+        "name": "Completion 28 Sept 2028",
+        "className": "",
+        "text": "Completion 28 Sept 2028",
+        "attrs": [],
+        "figmaId": null,
+        "tag": "dd",
+        "fromComponent": true
+      }
+    ]
+  },
+  "states": [
+    {
+      "id": "state_74b2e0b33d87",
+      "name": "Drawer open",
+      "canvas": {
+        "rootId": "c1",
+        "nodes": [
+          {
+            "id": "c1",
+            "parentId": null,
+            "order": 0,
+            "kind": "frame",
+            "name": "RootLayout",
+            "className": "relative",
+            "text": null,
+            "attrs": [
+              {
+                "name": "lang",
+                "value": "en"
+              },
+              {
+                "name": "suppressHydrationWarning",
+                "value": "true"
+              }
+            ],
+            "figmaId": null
+          },
+          {
+            "id": "c2",
+            "parentId": "c1",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null
+          },
+          {
+            "id": "c3",
+            "parentId": "c2",
+            "order": 0,
+            "kind": "frame",
+            "name": "AppLayout",
+            "className": "min-h-dvh bg-background",
+            "text": null,
+            "attrs": [],
+            "figmaId": null
+          },
+          {
+            "id": "c4",
+            "parentId": "c3",
+            "order": 0,
+            "kind": "text",
+            "name": "Skip to content",
+            "className": "sr-only z-50 rounded-sm bg-accent px-4 py-3 text-style-label text-accent-foreground focus:not-sr-only focus:fixed focus:top-2 focus:left-2",
+            "text": "Skip to content",
+            "attrs": [
+              {
+                "name": "href",
+                "value": "#main"
+              }
+            ],
+            "figmaId": null,
+            "tag": "a"
+          },
+          {
+            "id": "c5",
+            "parentId": "c3",
+            "order": 1,
+            "kind": "frame",
+            "name": "Aside",
+            "className": "fixed inset-y-0 left-0 z-30 hidden w-sidebar border-r-2 border-border bg-surface lg:block",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "aside"
+          },
+          {
+            "id": "c6",
+            "parentId": "c5",
+            "order": 0,
+            "kind": "frame",
+            "name": "SidebarNav",
+            "className": "flex h-full flex-col",
+            "text": null,
+            "attrs": [],
+            "figmaId": null
+          },
+          {
+            "id": "c7",
+            "parentId": "c6",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex h-topbar shrink-0 items-center px-5",
+            "text": null,
+            "attrs": [],
+            "figmaId": null
+          },
+          {
+            "id": "c8",
+            "parentId": "c7",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "rounded-sm focus-visible:focus-ring",
+            "text": null,
+            "attrs": [
+              {
+                "name": "href",
+                "value": "/projects"
+              },
+              {
+                "name": "aria-label",
+                "value": "Plumb — all projects"
+              }
+            ],
+            "figmaId": null,
+            "tag": "a"
+          },
+          {
+            "id": "c9",
+            "parentId": "c8",
+            "order": 0,
+            "kind": "frame",
+            "name": "ProductLogo",
+            "className": "flex items-center gap-3",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c10",
+            "parentId": "c9",
+            "order": 0,
+            "kind": "icon",
+            "name": "LogoMark",
+            "className": "shrink-0 size-9",
+            "text": null,
+            "attrs": [
+              {
+                "name": "viewBox",
+                "value": "0 0 64 64"
+              },
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<rect width=\"64\" height=\"64\" rx=\"10\" class=\"fill-primary\"></rect><rect x=\"12\" y=\"46\" width=\"40\" height=\"6\" rx=\"1\" class=\"fill-primary-foreground\"></rect><rect x=\"19\" y=\"39\" width=\"26\" height=\"5\" rx=\"1\" class=\"fill-primary-foreground\"></rect><rect x=\"30.75\" y=\"11\" width=\"2.5\" height=\"15\" class=\"fill-primary-foreground\"></rect><rect x=\"25\" y=\"9\" width=\"14\" height=\"3\" rx=\"1\" class=\"fill-primary-foreground\"></rect><path d=\"M25 26h14l-7 11z\" class=\"fill-accent stroke-primary-foreground [stroke-width:0] dark:[stroke-width:1.5]\" stroke-linejoin=\"round\"></path>"
+          },
+          {
+            "id": "c11",
+            "parentId": "c9",
+            "order": 1,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex flex-col leading-none",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c12",
+            "parentId": "c11",
+            "order": 0,
+            "kind": "text",
+            "name": "Plumb",
+            "className": "font-display text-style-h3 leading-none font-bold text-foreground",
+            "text": "Plumb",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c13",
+            "parentId": "c11",
+            "order": 1,
+            "kind": "text",
+            "name": "by Plinthwork",
+            "className": "text-style-overline uppercase text-foreground-subtle",
+            "text": "by Plinthwork",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c14",
+            "parentId": "c6",
+            "order": 1,
+            "kind": "frame",
+            "name": "Nav",
+            "className": "flex flex-1 flex-col gap-6 overflow-y-auto px-3 py-4",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-label",
+                "value": "Main"
+              }
+            ],
+            "figmaId": null,
+            "tag": "nav"
+          },
+          {
+            "id": "c15",
+            "parentId": "c14",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex flex-col gap-1",
+            "text": null,
+            "attrs": [],
+            "figmaId": null
+          },
+          {
+            "id": "c16",
+            "parentId": "c15",
+            "order": 0,
+            "kind": "text",
+            "name": "This project",
+            "className": "px-3 pb-1 text-style-overline uppercase text-foreground-subtle",
+            "text": "This project",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "p"
+          },
+          {
+            "id": "c17",
+            "parentId": "c15",
+            "order": 1,
+            "kind": "frame",
+            "name": "List",
+            "className": "flex flex-col gap-1",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "ul"
+          },
+          {
+            "id": "c18",
+            "parentId": "c17",
+            "order": 0,
+            "kind": "frame",
+            "name": "List item (repeated)",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "li"
+          },
+          {
+            "id": "c19",
+            "parentId": "c18",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex min-h-control-md items-center gap-3 rounded-sm px-3 text-style-label transition-colors focus-visible:focus-ring [&_svg]:size-icon-md [&_svg]:shrink-0",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "a"
+          },
+          {
+            "id": "c20",
+            "parentId": "c19",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: MessageSquareText",
+            "className": "w-[24px] h-[24px]",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\" />\n  <path d=\"M7 11h10\" />\n  <path d=\"M7 15h6\" />\n  <path d=\"M7 7h8\" /></g>"
+          },
+          {
+            "id": "c21",
+            "parentId": "c19",
+            "order": 1,
+            "kind": "text",
+            "name": "Chat",
+            "className": "",
+            "text": "Chat",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c22",
+            "parentId": "c17",
+            "order": 1,
+            "kind": "frame",
+            "name": "List item (repeated)",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "li"
+          },
+          {
+            "id": "c23",
+            "parentId": "c22",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex min-h-control-md items-center gap-3 rounded-sm px-3 text-style-label transition-colors focus-visible:focus-ring [&_svg]:size-icon-md [&_svg]:shrink-0",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "a"
+          },
+          {
+            "id": "c24",
+            "parentId": "c23",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: Search",
+            "className": "w-[24px] h-[24px]",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m21 21-4.34-4.34\" />\n  <circle cx=\"11\" cy=\"11\" r=\"8\" /></g>"
+          },
+          {
+            "id": "c25",
+            "parentId": "c23",
+            "order": 1,
+            "kind": "text",
+            "name": "Search",
+            "className": "",
+            "text": "Search",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c26",
+            "parentId": "c17",
+            "order": 2,
+            "kind": "frame",
+            "name": "List item (repeated)",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "li"
+          },
+          {
+            "id": "c27",
+            "parentId": "c26",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex min-h-control-md items-center gap-3 rounded-sm px-3 text-style-label transition-colors focus-visible:focus-ring [&_svg]:size-icon-md [&_svg]:shrink-0",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "a"
+          },
+          {
+            "id": "c28",
+            "parentId": "c27",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: FolderOpen",
+            "className": "w-[24px] h-[24px]",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2\" /></g>"
+          },
+          {
+            "id": "c29",
+            "parentId": "c27",
+            "order": 1,
+            "kind": "text",
+            "name": "Documents",
+            "className": "",
+            "text": "Documents",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c30",
+            "parentId": "c17",
+            "order": 3,
+            "kind": "frame",
+            "name": "List item (repeated)",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "li"
+          },
+          {
+            "id": "c31",
+            "parentId": "c30",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex min-h-control-md items-center gap-3 rounded-sm px-3 text-style-label transition-colors focus-visible:focus-ring [&_svg]:size-icon-md [&_svg]:shrink-0",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "a"
+          },
+          {
+            "id": "c32",
+            "parentId": "c31",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: Brain",
+            "className": "w-[24px] h-[24px]",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 18V5\" />\n  <path d=\"M15 13a4.17 4.17 0 01-3-4 4.17 4.17 0 01-3 4\" />\n  <path d=\"M17.707 6.294A3 3 0 1012 5a3 3 0 10-5.707 1.294\" />\n  <path d=\"M17.996 5.125a4 4 0 012.526 5.77\" />\n  <path d=\"M18 18a4 4 0 002-7.465\" />\n  <path d=\"M19.967 17.482a4 4 0 11-7.967.517 4 4 0 11-7.967-.517\" />\n  <path d=\"M6 18a4 4 0 01-2-7.465\" />\n  <path d=\"M6.004 5.125a4 4 0 00-2.526 5.77\" /></g>"
+          },
+          {
+            "id": "c33",
+            "parentId": "c31",
+            "order": 1,
+            "kind": "text",
+            "name": "Memory",
+            "className": "",
+            "text": "Memory",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c34",
+            "parentId": "c14",
+            "order": 1,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex flex-col gap-1",
+            "text": null,
+            "attrs": [],
+            "figmaId": null
+          },
+          {
+            "id": "c35",
+            "parentId": "c34",
+            "order": 0,
+            "kind": "text",
+            "name": "Workspace",
+            "className": "px-3 pb-1 text-style-overline uppercase text-foreground-subtle",
+            "text": "Workspace",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "p"
+          },
+          {
+            "id": "c36",
+            "parentId": "c34",
+            "order": 1,
+            "kind": "frame",
+            "name": "List",
+            "className": "flex flex-col gap-1",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "ul"
+          },
+          {
+            "id": "c37",
+            "parentId": "c36",
+            "order": 0,
+            "kind": "frame",
+            "name": "List item (repeated)",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "li"
+          },
+          {
+            "id": "c38",
+            "parentId": "c37",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex min-h-control-md items-center gap-3 rounded-sm px-3 transition-colors focus-visible:focus-ring [&_svg]:size-icon-md [&_svg]:shrink-0 bg-primary-subtle text-primary-subtle-foreground shadow-[inset_4px_0_0_var(--color-primary)]",
+            "text": null,
+            "attrs": [
+              {
+                "name": "href",
+                "value": "/projects"
+              },
+              {
+                "name": "aria-current",
+                "value": "page"
+              }
+            ],
+            "figmaId": null,
+            "tag": "a"
+          },
+          {
+            "id": "c39",
+            "parentId": "c38",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: LayoutGrid",
+            "className": "w-[24px] h-[24px]",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"7\" height=\"7\" x=\"3\" y=\"3\" rx=\"1\" />\n  <rect width=\"7\" height=\"7\" x=\"14\" y=\"3\" rx=\"1\" />\n  <rect width=\"7\" height=\"7\" x=\"14\" y=\"14\" rx=\"1\" />\n  <rect width=\"7\" height=\"7\" x=\"3\" y=\"14\" rx=\"1\" /></g>"
+          },
+          {
+            "id": "c40",
+            "parentId": "c38",
+            "order": 1,
+            "kind": "text",
+            "name": "All projects",
+            "className": "",
+            "text": "All projects",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c41",
+            "parentId": "c6",
+            "order": 2,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "shrink-0 border-t-2 border-border p-4",
+            "text": null,
+            "attrs": [],
+            "figmaId": null
+          },
+          {
+            "id": "c42",
+            "parentId": "c41",
+            "order": 0,
+            "kind": "frame",
+            "name": "MockModeBadge",
+            "className": "inline-flex w-fit shrink-0 items-center gap-1.5 whitespace-nowrap rounded-sm border-2 font-bold [&_svg]:shrink-0 border-transparent bg-warning-subtle h-6 px-1.5 text-style-caption [&_svg]:size-icon-xs mb-2",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c43",
+            "parentId": "c42",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: FlaskConical",
+            "className": "w-[24px] h-[24px]",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2\" />\n  <path d=\"M6.453 15h11.094\" />\n  <path d=\"M8.5 2h7\" /></g>"
+          },
+          {
+            "id": "c44",
+            "parentId": "c42",
+            "order": 1,
+            "kind": "text",
+            "name": "Mock: Slow responses",
+            "className": "",
+            "text": "Mock: Slow responses",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c45",
+            "parentId": "c41",
+            "order": 1,
+            "kind": "text",
+            "name": "Demo data · nothing leaves …",
+            "className": "text-style-caption text-foreground-subtle",
+            "text": "Demo data · nothing leaves your browser",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "p"
+          },
+          {
+            "id": "c46",
+            "parentId": "c3",
+            "order": 2,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex min-h-dvh flex-col lg:pl-sidebar",
+            "text": null,
+            "attrs": [],
+            "figmaId": null
+          },
+          {
+            "id": "c47",
+            "parentId": "c46",
+            "order": 0,
+            "kind": "frame",
+            "name": "Header",
+            "className": "sticky top-0 z-20 flex h-topbar shrink-0 items-center gap-2 border-b-2 border-border bg-background/95 px-3 backdrop-blur sm:gap-3 sm:px-6",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "header"
+          },
+          {
+            "id": "c48",
+            "parentId": "c47",
+            "order": 0,
+            "kind": "button",
+            "name": "IconButton",
+            "className": "relative inline-flex shrink-0 items-center justify-center rounded-sm border-2 border-transparent transition-colors focus-visible:focus-ring disabled:pointer-events-none [&_svg]:pointer-events-none [&_svg]:shrink-0 bg-transparent text-foreground-muted hover:bg-surface-hover hover:text-foreground active:bg-surface-active disabled:text-foreground-disabled size-control-md [&_svg]:size-icon-md lg:hidden",
+            "text": "",
+            "attrs": [
+              {
+                "name": "aria-label",
+                "value": "Open navigation"
+              },
+              {
+                "name": "aria-busy",
+                "value": "false"
+              }
+            ],
+            "figmaId": null
+          },
+          {
+            "id": "c49",
+            "parentId": "c48",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: Menu",
+            "className": "w-[24px] h-[24px]",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5h16\" />\n  <path d=\"M4 12h16\" />\n  <path d=\"M4 19h16\" /></g>"
+          },
+          {
+            "id": "c50",
+            "parentId": "c47",
+            "order": 1,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "min-w-0 flex-1",
+            "text": null,
+            "attrs": [],
+            "figmaId": null
+          },
+          {
+            "id": "c51",
+            "parentId": "c50",
+            "order": 0,
+            "kind": "button",
+            "name": "DropdownMenuTrigger",
+            "className": "flex min-h-control-md max-w-full min-w-0 items-center gap-3 rounded-sm border-2 border-border bg-surface pr-3 pl-1.5 text-left hover:border-border-strong focus-visible:focus-ring",
+            "text": "",
+            "attrs": [],
+            "figmaId": null
+          },
+          {
+            "id": "c52",
+            "parentId": "c51",
+            "order": 0,
+            "kind": "frame",
+            "name": "Avatar",
+            "className": "relative inline-flex shrink-0 items-center justify-center overflow-hidden font-bold select-none size-8 rounded-sm bg-primary text-primary-foreground",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c53",
+            "parentId": "c52",
+            "order": 0,
+            "kind": "text",
+            "name": "AvatarPrimitive.Fallback: ALD",
+            "className": "",
+            "text": "ALD",
+            "attrs": [
+              {
+                "name": "aria-label",
+                "value": "Aldermoor Court"
+              },
+              {
+                "name": "role",
+                "value": "img"
+              }
+            ],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c54",
+            "parentId": "c51",
+            "order": 1,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex min-w-0 flex-col leading-tight",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c55",
+            "parentId": "c54",
+            "order": 0,
+            "kind": "text",
+            "name": "Project",
+            "className": "text-style-overline uppercase text-foreground-subtle",
+            "text": "Project",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c56",
+            "parentId": "c54",
+            "order": 1,
+            "kind": "text",
+            "name": "Aldermoor Court",
+            "className": "truncate text-style-label",
+            "text": "Aldermoor Court",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c57",
+            "parentId": "c51",
+            "order": 2,
+            "kind": "icon",
+            "name": "Icon: ChevronsUpDown",
+            "className": "ml-1 size-icon-sm shrink-0 text-foreground-muted",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m7 15 5 5 5-5\" />\n  <path d=\"m7 9 5-5 5 5\" /></g>"
+          },
+          {
+            "id": "c58",
+            "parentId": "c51",
+            "order": 3,
+            "kind": "text",
+            "name": "Switch project",
+            "className": "sr-only",
+            "text": "Switch project",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c59",
+            "parentId": "c47",
+            "order": 2,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex shrink-0 items-center gap-1 sm:gap-2",
+            "text": null,
+            "attrs": [],
+            "figmaId": null
+          },
+          {
+            "id": "c60",
+            "parentId": "c59",
+            "order": 0,
+            "kind": "button",
+            "name": "IconButton",
+            "className": "relative inline-flex shrink-0 items-center justify-center rounded-sm border-2 border-transparent transition-colors focus-visible:focus-ring disabled:pointer-events-none [&_svg]:pointer-events-none [&_svg]:shrink-0 bg-transparent text-foreground-muted hover:bg-surface-hover hover:text-foreground active:bg-surface-active disabled:text-foreground-disabled size-control-md [&_svg]:size-icon-md",
+            "text": "",
+            "attrs": [
+              {
+                "name": "aria-label",
+                "value": "Change theme"
+              },
+              {
+                "name": "aria-busy",
+                "value": "false"
+              }
+            ],
+            "figmaId": null
+          },
+          {
+            "id": "c61",
+            "parentId": "c60",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: Sun",
+            "className": "dark:hidden w-[24px] h-[24px]",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"4\" />\n  <path d=\"M12 2v2\" />\n  <path d=\"M12 20v2\" />\n  <path d=\"m4.93 4.93 1.41 1.41\" />\n  <path d=\"m17.66 17.66 1.41 1.41\" />\n  <path d=\"M2 12h2\" />\n  <path d=\"M20 12h2\" />\n  <path d=\"m6.34 17.66-1.41 1.41\" />\n  <path d=\"m19.07 4.93-1.41 1.41\" /></g>"
+          },
+          {
+            "id": "c62",
+            "parentId": "c60",
+            "order": 1,
+            "kind": "icon",
+            "name": "Icon: Moon",
+            "className": "hidden dark:block w-[24px] h-[24px]",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401\" /></g>"
+          },
+          {
+            "id": "c63",
+            "parentId": "c59",
+            "order": 1,
+            "kind": "button",
+            "name": "DropdownMenuTrigger",
+            "className": "flex min-h-control-md items-center gap-2 rounded-sm px-1.5 hover:bg-surface-hover focus-visible:focus-ring",
+            "text": "",
+            "attrs": [],
+            "figmaId": null
+          },
+          {
+            "id": "c64",
+            "parentId": "c63",
+            "order": 0,
+            "kind": "frame",
+            "name": "Avatar",
+            "className": "relative inline-flex shrink-0 items-center justify-center overflow-hidden font-bold select-none size-10 rounded-full bg-primary text-primary-foreground",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c65",
+            "parentId": "c64",
+            "order": 0,
+            "kind": "text",
+            "name": "AvatarPrimitive.Fallback: DW",
+            "className": "",
+            "text": "DW",
+            "attrs": [
+              {
+                "name": "aria-label",
+                "value": "Dana Whitlock"
+              },
+              {
+                "name": "role",
+                "value": "img"
+              }
+            ],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c66",
+            "parentId": "c63",
+            "order": 1,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "hidden flex-col items-start leading-tight xl:flex",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c67",
+            "parentId": "c66",
+            "order": 0,
+            "kind": "text",
+            "name": "Dana Whitlock",
+            "className": "text-style-label",
+            "text": "Dana Whitlock",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c68",
+            "parentId": "c66",
+            "order": 1,
+            "kind": "text",
+            "name": "Site manager · Halvern Build",
+            "className": "text-style-caption text-foreground-subtle",
+            "text": "Site manager · Halvern Build",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c69",
+            "parentId": "c63",
+            "order": 2,
+            "kind": "icon",
+            "name": "Icon: ChevronDown",
+            "className": "hidden size-icon-sm text-foreground-muted xl:block",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m6 9 6 6 6-6\" /></g>"
+          },
+          {
+            "id": "c70",
+            "parentId": "c63",
+            "order": 3,
+            "kind": "text",
+            "name": "Account menu for Dana Whitl…",
+            "className": "sr-only xl:hidden",
+            "text": "Account menu for Dana Whitlock",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span"
+          },
+          {
+            "id": "c71",
+            "parentId": "c46",
+            "order": 1,
+            "kind": "frame",
+            "name": "Main",
+            "className": "flex-1 px-4 py-6 outline-none sm:px-6 lg:px-10 lg:py-8",
+            "text": null,
+            "attrs": [
+              {
+                "name": "id",
+                "value": "main"
+              },
+              {
+                "name": "tabIndex",
+                "value": "-1"
+              }
+            ],
+            "figmaId": null,
+            "tag": "main"
+          },
+          {
+            "id": "c72",
+            "parentId": "c71",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "mx-auto w-full max-w-content",
+            "text": null,
+            "attrs": [],
+            "figmaId": null
+          },
+          {
+            "id": "c73",
+            "parentId": "c72",
+            "order": 0,
+            "kind": "frame",
+            "name": "ProjectsList",
+            "className": "flex flex-col gap-6",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "usesComponent": {
+              "name": "ProjectsList",
+              "path": "components/constructiontest/features/projects/projects-list.tsx",
+              "part": true,
+              "file": "components/constructiontest/app/(app)/projects/page.tsx",
+              "at": 213,
+              "props": [],
+              "cantDetach": "It can't be detached: it uses useMockQuery."
+            }
+          },
+          {
+            "id": "c74",
+            "parentId": "c73",
+            "order": 0,
+            "kind": "frame",
+            "name": "PageHeader",
+            "className": "flex flex-col gap-3 pb-6 rule-ticks",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "header",
+            "usesComponent": {
+              "name": "PageHeader",
+              "path": "components/constructiontest/components/ui/page-header.tsx",
+              "workspaceId": "ws_7516a0e0991b",
+              "file": "components/constructiontest/features/projects/projects-list.tsx",
+              "at": 975,
+              "props": [
+                {
+                  "name": "title",
+                  "value": "Projects",
+                  "set": true
+                },
+                {
+                  "name": "description",
+                  "value": "Pick a project to ask questions about its documents, decisions and deadlines.",
+                  "set": true
+                },
+                {
+                  "name": "eyebrow",
+                  "value": "Halvern Build",
+                  "set": true
+                },
+                {
+                  "name": "actions",
+                  "value": ""
+                },
+                {
+                  "name": "breadcrumbs",
+                  "value": ""
+                }
+              ],
+              "cantDetach": "It can't be detached: it passes the rest of its props on."
+            },
+            "fromComponent": true
+          },
+          {
+            "id": "c75",
+            "parentId": "c74",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex flex-col gap-4 md:flex-row md:items-end md:justify-between",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c76",
+            "parentId": "c75",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex min-w-0 flex-col gap-1",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c77",
+            "parentId": "c76",
+            "order": 0,
+            "kind": "text",
+            "name": "Halvern Build",
+            "className": "text-style-overline uppercase text-primary",
+            "text": "Halvern Build",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "p",
+            "fromComponent": true
+          },
+          {
+            "id": "c78",
+            "parentId": "c76",
+            "order": 1,
+            "kind": "text",
+            "name": "Heading",
+            "className": "font-display text-style-h2 text-balance text-foreground md:text-style-h1",
+            "text": "Projects",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "h1",
+            "fromComponent": true
+          },
+          {
+            "id": "c79",
+            "parentId": "c76",
+            "order": 2,
+            "kind": "text",
+            "name": "Pick a project to ask quest…",
+            "className": "max-w-prose text-style-body text-foreground-muted",
+            "text": "Pick a project to ask questions about its documents, decisions and deadlines.",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "p",
+            "fromComponent": true
+          },
+          {
+            "id": "c80",
+            "parentId": "c73",
+            "order": 1,
+            "kind": "frame",
+            "name": "List",
+            "className": "grid gap-4 md:grid-cols-2 xl:grid-cols-3",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "ul",
+            "fromComponent": true
+          },
+          {
+            "id": "c81",
+            "parentId": "c80",
+            "order": 0,
+            "kind": "frame",
+            "name": "List item (repeated)",
+            "className": "flex",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "li",
+            "fromComponent": true
+          },
+          {
+            "id": "c82",
+            "parentId": "c81",
+            "order": 0,
+            "kind": "frame",
+            "name": "ProjectCard",
+            "className": "flex flex-col border-2 text-foreground border-border bg-surface shadow-xs cursor-pointer transition-[border-color,box-shadow,background-color] hover:border-border-strong hover:shadow-sm active:bg-surface-hover focus-visible:focus-ring group/card w-full gap-4 rounded-none p-5",
+            "text": null,
+            "attrs": [
+              {
+                "name": "href",
+                "value": "/projects/prj-aldermoor/documents"
+              },
+              {
+                "name": "data-padding",
+                "value": "md"
+              }
+            ],
+            "figmaId": null,
+            "tag": "a",
+            "fromComponent": true
+          },
+          {
+            "id": "c83",
+            "parentId": "c82",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex items-start gap-3",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c84",
+            "parentId": "c83",
+            "order": 0,
+            "kind": "frame",
+            "name": "Avatar",
+            "className": "relative inline-flex shrink-0 items-center justify-center overflow-hidden font-bold select-none size-12 rounded-sm bg-primary text-primary-foreground",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "usesComponent": {
+              "name": "Avatar",
+              "path": "components/constructiontest/components/ui/avatar.tsx",
+              "workspaceId": "ws_242c5f00d7bb",
+              "file": "components/constructiontest/features/projects/projects-list.tsx",
+              "at": 3113,
+              "props": [
+                {
+                  "name": "name",
+                  "value": null,
+                  "set": true
+                },
+                {
+                  "name": "src",
+                  "value": ""
+                },
+                {
+                  "name": "size",
+                  "value": "lg",
+                  "set": true
+                },
+                {
+                  "name": "shape",
+                  "value": "square",
+                  "set": true
+                },
+                {
+                  "name": "tone",
+                  "value": null,
+                  "set": true
+                },
+                {
+                  "name": "initials",
+                  "value": null,
+                  "set": true
+                }
+              ],
+              "cantDetach": "It can't be detached: it uses “avatarVariants”, written in its file."
+            },
+            "fromComponent": true
+          },
+          {
+            "id": "c85",
+            "parentId": "c84",
+            "order": 0,
+            "kind": "text",
+            "name": "AvatarPrimitive.Fallback: ALD",
+            "className": "",
+            "text": "ALD",
+            "attrs": [
+              {
+                "name": "aria-label",
+                "value": "Aldermoor Court"
+              },
+              {
+                "name": "role",
+                "value": "img"
+              }
+            ],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c86",
+            "parentId": "c83",
+            "order": 1,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex min-w-0 flex-1 flex-col gap-1",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c87",
+            "parentId": "c86",
+            "order": 0,
+            "kind": "text",
+            "name": "Heading",
+            "className": "font-display text-style-h3 text-foreground",
+            "text": "Aldermoor Court",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "h2",
+            "fromComponent": true
+          },
+          {
+            "id": "c88",
+            "parentId": "c86",
+            "order": 1,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex flex-wrap items-center gap-2",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c89",
+            "parentId": "c88",
+            "order": 0,
+            "kind": "frame",
+            "name": "Badge",
+            "className": "inline-flex w-fit shrink-0 items-center gap-1.5 whitespace-nowrap rounded-sm border-2 font-bold [&_svg]:shrink-0 border-transparent bg-success-subtle h-6 px-1.5 text-style-caption [&_svg]:size-icon-xs",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "usesComponent": {
+              "name": "Badge",
+              "path": "components/constructiontest/components/ui/badge.tsx",
+              "workspaceId": "ws_7f4f657252fa",
+              "file": "components/constructiontest/features/projects/projects-list.tsx",
+              "at": 3441,
+              "props": [
+                {
+                  "name": "tone",
+                  "value": null,
+                  "set": true
+                },
+                {
+                  "name": "size",
+                  "value": "sm",
+                  "set": true
+                },
+                {
+                  "name": "dot",
+                  "value": "true",
+                  "set": true
+                }
+              ],
+              "cantDetach": "It can't be detached: it passes the rest of its props on."
+            },
+            "fromComponent": true
+          },
+          {
+            "id": "c90",
+            "parentId": "c89",
+            "order": 0,
+            "kind": "box",
+            "name": "Box",
+            "className": "size-2 rounded-full bg-success",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              }
+            ],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c91",
+            "parentId": "c89",
+            "order": 1,
+            "kind": "text",
+            "name": "Active",
+            "className": "",
+            "text": "Active",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c92",
+            "parentId": "c88",
+            "order": 1,
+            "kind": "text",
+            "name": "Superstructure & envelope",
+            "className": "text-style-body-sm text-foreground-muted",
+            "text": "Superstructure & envelope",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c93",
+            "parentId": "c83",
+            "order": 2,
+            "kind": "icon",
+            "name": "Icon: ArrowRight",
+            "className": "mt-1 size-icon-md shrink-0 text-foreground-subtle",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14\" />\n  <path d=\"m12 5 7 7-7 7\" /></g>",
+            "fromComponent": true
+          },
+          {
+            "id": "c94",
+            "parentId": "c82",
+            "order": 1,
+            "kind": "text",
+            "name": "Six-storey residential buil…",
+            "className": "line-clamp-2 text-style-body text-foreground-muted",
+            "text": "Six-storey residential building with 48 apartments above a one-level underground car park (62 spaces) on a reinforced concrete raft. In-situ concrete frame, brick slip rainscreen facade and aluminium windows.",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "p",
+            "fromComponent": true
+          },
+          {
+            "id": "c95",
+            "parentId": "c82",
+            "order": 2,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "mt-auto grid gap-1.5 border-t-2 border-border pt-4 text-style-body-sm text-foreground-muted",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dl",
+            "fromComponent": true
+          },
+          {
+            "id": "c96",
+            "parentId": "c95",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex items-center gap-2",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c97",
+            "parentId": "c96",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dt",
+            "fromComponent": true
+          },
+          {
+            "id": "c98",
+            "parentId": "c97",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: MapPin",
+            "className": "size-icon-sm",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\" />\n  <circle cx=\"12\" cy=\"10\" r=\"3\" /></g>",
+            "fromComponent": true
+          },
+          {
+            "id": "c99",
+            "parentId": "c97",
+            "order": 1,
+            "kind": "text",
+            "name": "Address",
+            "className": "sr-only",
+            "text": "Address",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c100",
+            "parentId": "c96",
+            "order": 1,
+            "kind": "text",
+            "name": "14 Aldermoor Road, Eastbrook",
+            "className": "truncate",
+            "text": "14 Aldermoor Road, Eastbrook",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dd",
+            "fromComponent": true
+          },
+          {
+            "id": "c101",
+            "parentId": "c95",
+            "order": 1,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex items-center gap-2",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c102",
+            "parentId": "c101",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dt",
+            "fromComponent": true
+          },
+          {
+            "id": "c103",
+            "parentId": "c102",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: FileStack",
+            "className": "size-icon-sm",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M11 21a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1\" />\n  <path d=\"M16 16a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1\" />\n  <path d=\"M21 6a2 2 0 0 0-.586-1.414l-2-2A2 2 0 0 0 17 2h-3a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1z\" /></g>",
+            "fromComponent": true
+          },
+          {
+            "id": "c104",
+            "parentId": "c102",
+            "order": 1,
+            "kind": "text",
+            "name": "Documents",
+            "className": "sr-only",
+            "text": "Documents",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c105",
+            "parentId": "c101",
+            "order": 1,
+            "kind": "text",
+            "name": "30 documents · updated Just…",
+            "className": "",
+            "text": "30 documents · updated Just now",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dd",
+            "fromComponent": true
+          },
+          {
+            "id": "c106",
+            "parentId": "c95",
+            "order": 2,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex items-center gap-2",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c107",
+            "parentId": "c106",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dt",
+            "fromComponent": true
+          },
+          {
+            "id": "c108",
+            "parentId": "c107",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: CalendarClock",
+            "className": "size-icon-sm",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16 2v3\" />\n  <path d=\"M17 15.5v1.7l1 .625\" />\n  <path d=\"M21 8.936V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.935\" />\n  <path d=\"M3 9h9.873\" />\n  <path d=\"M8 2v3\" />\n  <circle cx=\"17\" cy=\"17\" r=\"5\" /></g>",
+            "fromComponent": true
+          },
+          {
+            "id": "c109",
+            "parentId": "c107",
+            "order": 1,
+            "kind": "text",
+            "name": "Planned completion",
+            "className": "sr-only",
+            "text": "Planned completion",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c110",
+            "parentId": "c106",
+            "order": 1,
+            "kind": "text",
+            "name": "Completion 29 Jun 2027",
+            "className": "",
+            "text": "Completion 29 Jun 2027",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dd",
+            "fromComponent": true
+          },
+          {
+            "id": "c111",
+            "parentId": "c80",
+            "order": 1,
+            "kind": "frame",
+            "name": "List item (repeated)",
+            "className": "flex",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "li",
+            "fromComponent": true
+          },
+          {
+            "id": "c112",
+            "parentId": "c111",
+            "order": 0,
+            "kind": "frame",
+            "name": "ProjectCard",
+            "className": "flex flex-col border-2 text-foreground border-border bg-surface shadow-xs cursor-pointer transition-[border-color,box-shadow,background-color] hover:border-border-strong hover:shadow-sm active:bg-surface-hover focus-visible:focus-ring group/card w-full gap-4 rounded-none p-5",
+            "text": null,
+            "attrs": [
+              {
+                "name": "href",
+                "value": "/projects/prj-kestrel/documents"
+              },
+              {
+                "name": "data-padding",
+                "value": "md"
+              }
+            ],
+            "figmaId": null,
+            "tag": "a",
+            "fromComponent": true
+          },
+          {
+            "id": "c113",
+            "parentId": "c112",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex items-start gap-3",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c114",
+            "parentId": "c113",
+            "order": 0,
+            "kind": "frame",
+            "name": "Avatar",
+            "className": "relative inline-flex shrink-0 items-center justify-center overflow-hidden font-bold select-none size-12 rounded-sm bg-accent text-accent-foreground",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "usesComponent": {
+              "name": "Avatar",
+              "path": "components/constructiontest/components/ui/avatar.tsx",
+              "workspaceId": "ws_242c5f00d7bb",
+              "file": "components/constructiontest/features/projects/projects-list.tsx",
+              "at": 3113,
+              "props": [
+                {
+                  "name": "name",
+                  "value": null,
+                  "set": true
+                },
+                {
+                  "name": "src",
+                  "value": ""
+                },
+                {
+                  "name": "size",
+                  "value": "lg",
+                  "set": true
+                },
+                {
+                  "name": "shape",
+                  "value": "square",
+                  "set": true
+                },
+                {
+                  "name": "tone",
+                  "value": null,
+                  "set": true
+                },
+                {
+                  "name": "initials",
+                  "value": null,
+                  "set": true
+                }
+              ],
+              "cantDetach": "It can't be detached: it uses “avatarVariants”, written in its file."
+            },
+            "fromComponent": true
+          },
+          {
+            "id": "c115",
+            "parentId": "c114",
+            "order": 0,
+            "kind": "text",
+            "name": "AvatarPrimitive.Fallback: KES",
+            "className": "",
+            "text": "KES",
+            "attrs": [
+              {
+                "name": "aria-label",
+                "value": "Kestrel Lane Townhouses"
+              },
+              {
+                "name": "role",
+                "value": "img"
+              }
+            ],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c116",
+            "parentId": "c113",
+            "order": 1,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex min-w-0 flex-1 flex-col gap-1",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c117",
+            "parentId": "c116",
+            "order": 0,
+            "kind": "text",
+            "name": "Heading",
+            "className": "font-display text-style-h3 text-foreground",
+            "text": "Kestrel Lane Townhouses",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "h2",
+            "fromComponent": true
+          },
+          {
+            "id": "c118",
+            "parentId": "c116",
+            "order": 1,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex flex-wrap items-center gap-2",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c119",
+            "parentId": "c118",
+            "order": 0,
+            "kind": "frame",
+            "name": "Badge",
+            "className": "inline-flex w-fit shrink-0 items-center gap-1.5 whitespace-nowrap rounded-sm border-2 font-bold [&_svg]:shrink-0 border-transparent bg-success-subtle h-6 px-1.5 text-style-caption [&_svg]:size-icon-xs",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "usesComponent": {
+              "name": "Badge",
+              "path": "components/constructiontest/components/ui/badge.tsx",
+              "workspaceId": "ws_7f4f657252fa",
+              "file": "components/constructiontest/features/projects/projects-list.tsx",
+              "at": 3441,
+              "props": [
+                {
+                  "name": "tone",
+                  "value": null,
+                  "set": true
+                },
+                {
+                  "name": "size",
+                  "value": "sm",
+                  "set": true
+                },
+                {
+                  "name": "dot",
+                  "value": "true",
+                  "set": true
+                }
+              ],
+              "cantDetach": "It can't be detached: it passes the rest of its props on."
+            },
+            "fromComponent": true
+          },
+          {
+            "id": "c120",
+            "parentId": "c119",
+            "order": 0,
+            "kind": "box",
+            "name": "Box",
+            "className": "size-2 rounded-full bg-success",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              }
+            ],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c121",
+            "parentId": "c119",
+            "order": 1,
+            "kind": "text",
+            "name": "Active",
+            "className": "",
+            "text": "Active",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c122",
+            "parentId": "c118",
+            "order": 1,
+            "kind": "text",
+            "name": "Fit-out",
+            "className": "text-style-body-sm text-foreground-muted",
+            "text": "Fit-out",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c123",
+            "parentId": "c113",
+            "order": 2,
+            "kind": "icon",
+            "name": "Icon: ArrowRight",
+            "className": "mt-1 size-icon-md shrink-0 text-foreground-subtle",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14\" />\n  <path d=\"m12 5 7 7-7 7\" /></g>",
+            "fromComponent": true
+          },
+          {
+            "id": "c124",
+            "parentId": "c112",
+            "order": 1,
+            "kind": "text",
+            "name": "Eight two-storey, three-bed…",
+            "className": "line-clamp-2 text-style-body text-foreground-muted",
+            "text": "Eight two-storey, three-bedroom timber-frame townhouses with private gardens, MVHR and individual air source heat pumps.",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "p",
+            "fromComponent": true
+          },
+          {
+            "id": "c125",
+            "parentId": "c112",
+            "order": 2,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "mt-auto grid gap-1.5 border-t-2 border-border pt-4 text-style-body-sm text-foreground-muted",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dl",
+            "fromComponent": true
+          },
+          {
+            "id": "c126",
+            "parentId": "c125",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex items-center gap-2",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c127",
+            "parentId": "c126",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dt",
+            "fromComponent": true
+          },
+          {
+            "id": "c128",
+            "parentId": "c127",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: MapPin",
+            "className": "size-icon-sm",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\" />\n  <circle cx=\"12\" cy=\"10\" r=\"3\" /></g>",
+            "fromComponent": true
+          },
+          {
+            "id": "c129",
+            "parentId": "c127",
+            "order": 1,
+            "kind": "text",
+            "name": "Address",
+            "className": "sr-only",
+            "text": "Address",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c130",
+            "parentId": "c126",
+            "order": 1,
+            "kind": "text",
+            "name": "Plots 1–8, Kestrel Lane, Ea…",
+            "className": "truncate",
+            "text": "Plots 1–8, Kestrel Lane, Eastbrook",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dd",
+            "fromComponent": true
+          },
+          {
+            "id": "c131",
+            "parentId": "c125",
+            "order": 1,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex items-center gap-2",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c132",
+            "parentId": "c131",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dt",
+            "fromComponent": true
+          },
+          {
+            "id": "c133",
+            "parentId": "c132",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: FileStack",
+            "className": "size-icon-sm",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M11 21a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1\" />\n  <path d=\"M16 16a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1\" />\n  <path d=\"M21 6a2 2 0 0 0-.586-1.414l-2-2A2 2 0 0 0 17 2h-3a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1z\" /></g>",
+            "fromComponent": true
+          },
+          {
+            "id": "c134",
+            "parentId": "c132",
+            "order": 1,
+            "kind": "text",
+            "name": "Documents",
+            "className": "sr-only",
+            "text": "Documents",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c135",
+            "parentId": "c131",
+            "order": 1,
+            "kind": "text",
+            "name": "0 documents",
+            "className": "",
+            "text": "0 documents",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dd",
+            "fromComponent": true
+          },
+          {
+            "id": "c136",
+            "parentId": "c125",
+            "order": 2,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex items-center gap-2",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c137",
+            "parentId": "c136",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dt",
+            "fromComponent": true
+          },
+          {
+            "id": "c138",
+            "parentId": "c137",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: CalendarClock",
+            "className": "size-icon-sm",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16 2v3\" />\n  <path d=\"M17 15.5v1.7l1 .625\" />\n  <path d=\"M21 8.936V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.935\" />\n  <path d=\"M3 9h9.873\" />\n  <path d=\"M8 2v3\" />\n  <circle cx=\"17\" cy=\"17\" r=\"5\" /></g>",
+            "fromComponent": true
+          },
+          {
+            "id": "c139",
+            "parentId": "c137",
+            "order": 1,
+            "kind": "text",
+            "name": "Planned completion",
+            "className": "sr-only",
+            "text": "Planned completion",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c140",
+            "parentId": "c136",
+            "order": 1,
+            "kind": "text",
+            "name": "Completion 25 Feb 2027",
+            "className": "",
+            "text": "Completion 25 Feb 2027",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dd",
+            "fromComponent": true
+          },
+          {
+            "id": "c141",
+            "parentId": "c80",
+            "order": 2,
+            "kind": "frame",
+            "name": "List item (repeated)",
+            "className": "flex",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "li",
+            "fromComponent": true
+          },
+          {
+            "id": "c142",
+            "parentId": "c141",
+            "order": 0,
+            "kind": "frame",
+            "name": "ProjectCard",
+            "className": "flex flex-col border-2 text-foreground border-border bg-surface shadow-xs cursor-pointer transition-[border-color,box-shadow,background-color] hover:border-border-strong hover:shadow-sm active:bg-surface-hover focus-visible:focus-ring group/card w-full gap-4 rounded-none p-5",
+            "text": null,
+            "attrs": [
+              {
+                "name": "href",
+                "value": "/projects/prj-harbour/documents"
+              },
+              {
+                "name": "data-padding",
+                "value": "md"
+              }
+            ],
+            "figmaId": null,
+            "tag": "a",
+            "fromComponent": true
+          },
+          {
+            "id": "c143",
+            "parentId": "c142",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex items-start gap-3",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c144",
+            "parentId": "c143",
+            "order": 0,
+            "kind": "frame",
+            "name": "Avatar",
+            "className": "relative inline-flex shrink-0 items-center justify-center overflow-hidden font-bold select-none size-12 rounded-sm bg-info-subtle text-info-subtle-foreground",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "usesComponent": {
+              "name": "Avatar",
+              "path": "components/constructiontest/components/ui/avatar.tsx",
+              "workspaceId": "ws_242c5f00d7bb",
+              "file": "components/constructiontest/features/projects/projects-list.tsx",
+              "at": 3113,
+              "props": [
+                {
+                  "name": "name",
+                  "value": null,
+                  "set": true
+                },
+                {
+                  "name": "src",
+                  "value": ""
+                },
+                {
+                  "name": "size",
+                  "value": "lg",
+                  "set": true
+                },
+                {
+                  "name": "shape",
+                  "value": "square",
+                  "set": true
+                },
+                {
+                  "name": "tone",
+                  "value": null,
+                  "set": true
+                },
+                {
+                  "name": "initials",
+                  "value": null,
+                  "set": true
+                }
+              ],
+              "cantDetach": "It can't be detached: it uses “avatarVariants”, written in its file."
+            },
+            "fromComponent": true
+          },
+          {
+            "id": "c145",
+            "parentId": "c144",
+            "order": 0,
+            "kind": "text",
+            "name": "AvatarPrimitive.Fallback: HBY",
+            "className": "",
+            "text": "HBY",
+            "attrs": [
+              {
+                "name": "aria-label",
+                "value": "Harbour Yard Offices"
+              },
+              {
+                "name": "role",
+                "value": "img"
+              }
+            ],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c146",
+            "parentId": "c143",
+            "order": 1,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex min-w-0 flex-1 flex-col gap-1",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c147",
+            "parentId": "c146",
+            "order": 0,
+            "kind": "text",
+            "name": "Heading",
+            "className": "font-display text-style-h3 text-foreground",
+            "text": "Harbour Yard Offices",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "h2",
+            "fromComponent": true
+          },
+          {
+            "id": "c148",
+            "parentId": "c146",
+            "order": 1,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex flex-wrap items-center gap-2",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c149",
+            "parentId": "c148",
+            "order": 0,
+            "kind": "frame",
+            "name": "Badge",
+            "className": "inline-flex w-fit shrink-0 items-center gap-1.5 whitespace-nowrap rounded-sm border-2 font-bold [&_svg]:shrink-0 border-transparent bg-info-subtle h-6 px-1.5 text-style-caption [&_svg]:size-icon-xs",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "usesComponent": {
+              "name": "Badge",
+              "path": "components/constructiontest/components/ui/badge.tsx",
+              "workspaceId": "ws_7f4f657252fa",
+              "file": "components/constructiontest/features/projects/projects-list.tsx",
+              "at": 3441,
+              "props": [
+                {
+                  "name": "tone",
+                  "value": null,
+                  "set": true
+                },
+                {
+                  "name": "size",
+                  "value": "sm",
+                  "set": true
+                },
+                {
+                  "name": "dot",
+                  "value": "true",
+                  "set": true
+                }
+              ],
+              "cantDetach": "It can't be detached: it passes the rest of its props on."
+            },
+            "fromComponent": true
+          },
+          {
+            "id": "c150",
+            "parentId": "c149",
+            "order": 0,
+            "kind": "box",
+            "name": "Box",
+            "className": "size-2 rounded-full bg-info",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              }
+            ],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c151",
+            "parentId": "c149",
+            "order": 1,
+            "kind": "text",
+            "name": "Planning",
+            "className": "",
+            "text": "Planning",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c152",
+            "parentId": "c148",
+            "order": 1,
+            "kind": "text",
+            "name": "Planning & design",
+            "className": "text-style-body-sm text-foreground-muted",
+            "text": "Planning & design",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c153",
+            "parentId": "c143",
+            "order": 2,
+            "kind": "icon",
+            "name": "Icon: ArrowRight",
+            "className": "mt-1 size-icon-md shrink-0 text-foreground-subtle",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14\" />\n  <path d=\"m12 5 7 7-7 7\" /></g>",
+            "fromComponent": true
+          },
+          {
+            "id": "c154",
+            "parentId": "c142",
+            "order": 1,
+            "kind": "text",
+            "name": "Four-storey office building…",
+            "className": "line-clamp-2 text-style-body text-foreground-muted",
+            "text": "Four-storey office building of approximately 5,200 m² with ground floor retail, currently at planning and design stage.",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "p",
+            "fromComponent": true
+          },
+          {
+            "id": "c155",
+            "parentId": "c142",
+            "order": 2,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "mt-auto grid gap-1.5 border-t-2 border-border pt-4 text-style-body-sm text-foreground-muted",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dl",
+            "fromComponent": true
+          },
+          {
+            "id": "c156",
+            "parentId": "c155",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex items-center gap-2",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c157",
+            "parentId": "c156",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dt",
+            "fromComponent": true
+          },
+          {
+            "id": "c158",
+            "parentId": "c157",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: MapPin",
+            "className": "size-icon-sm",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\" />\n  <circle cx=\"12\" cy=\"10\" r=\"3\" /></g>",
+            "fromComponent": true
+          },
+          {
+            "id": "c159",
+            "parentId": "c157",
+            "order": 1,
+            "kind": "text",
+            "name": "Address",
+            "className": "sr-only",
+            "text": "Address",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c160",
+            "parentId": "c156",
+            "order": 1,
+            "kind": "text",
+            "name": "2 Harbour Yard, Eastbrook",
+            "className": "truncate",
+            "text": "2 Harbour Yard, Eastbrook",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dd",
+            "fromComponent": true
+          },
+          {
+            "id": "c161",
+            "parentId": "c155",
+            "order": 1,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex items-center gap-2",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c162",
+            "parentId": "c161",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dt",
+            "fromComponent": true
+          },
+          {
+            "id": "c163",
+            "parentId": "c162",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: FileStack",
+            "className": "size-icon-sm",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M11 21a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1\" />\n  <path d=\"M16 16a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1\" />\n  <path d=\"M21 6a2 2 0 0 0-.586-1.414l-2-2A2 2 0 0 0 17 2h-3a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1z\" /></g>",
+            "fromComponent": true
+          },
+          {
+            "id": "c164",
+            "parentId": "c162",
+            "order": 1,
+            "kind": "text",
+            "name": "Documents",
+            "className": "sr-only",
+            "text": "Documents",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c165",
+            "parentId": "c161",
+            "order": 1,
+            "kind": "text",
+            "name": "0 documents",
+            "className": "",
+            "text": "0 documents",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dd",
+            "fromComponent": true
+          },
+          {
+            "id": "c166",
+            "parentId": "c155",
+            "order": 2,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex items-center gap-2",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c167",
+            "parentId": "c166",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dt",
+            "fromComponent": true
+          },
+          {
+            "id": "c168",
+            "parentId": "c167",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: CalendarClock",
+            "className": "size-icon-sm",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16 2v3\" />\n  <path d=\"M17 15.5v1.7l1 .625\" />\n  <path d=\"M21 8.936V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.935\" />\n  <path d=\"M3 9h9.873\" />\n  <path d=\"M8 2v3\" />\n  <circle cx=\"17\" cy=\"17\" r=\"5\" /></g>",
+            "fromComponent": true
+          },
+          {
+            "id": "c169",
+            "parentId": "c167",
+            "order": 1,
+            "kind": "text",
+            "name": "Planned completion",
+            "className": "sr-only",
+            "text": "Planned completion",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c170",
+            "parentId": "c166",
+            "order": 1,
+            "kind": "text",
+            "name": "Completion 28 Sept 2028",
+            "className": "",
+            "text": "Completion 28 Sept 2028",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "dd",
+            "fromComponent": true
+          },
+          {
+            "id": "c171",
+            "parentId": "c1",
+            "order": 1,
+            "kind": "frame",
+            "name": "Dialog backdrop",
+            "className": "absolute inset-0 z-[100]",
+            "text": null,
+            "attrs": [],
+            "figmaId": null
+          },
+          {
+            "id": "c172",
+            "parentId": "c171",
+            "order": 0,
+            "kind": "frame",
+            "name": "SheetPrimitive.Portal",
+            "className": "contents",
+            "text": null,
+            "attrs": [],
+            "figmaId": null
+          },
+          {
+            "id": "c173",
+            "parentId": "c172",
+            "order": 0,
+            "kind": "box",
+            "name": "SheetPrimitive.Overlay",
+            "className": "fixed inset-0 z-50 bg-overlay data-[state=open]:animate-fade-in data-[state=closed]:animate-fade-out",
+            "text": null,
+            "attrs": [],
+            "figmaId": null
+          },
+          {
+            "id": "c174",
+            "parentId": "c172",
+            "order": 1,
+            "kind": "frame",
+            "name": "SheetPrimitive.Content",
+            "className": "fixed z-50 flex flex-col text-foreground shadow-lg outline-none border-border-strong inset-y-0 left-0 h-full w-full border-r-2 data-[state=open]:animate-slide-in-left data-[state=closed]:animate-slide-out-left max-w-sidebar bg-surface p-0",
+            "text": null,
+            "attrs": [],
+            "figmaId": null
+          },
+          {
+            "id": "c175",
+            "parentId": "c174",
+            "order": 0,
+            "kind": "text",
+            "name": "SheetTitle: Navigation",
+            "className": "font-display text-style-h3 sr-only",
+            "text": "Navigation",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "h2",
+            "usesComponent": {
+              "name": "SheetTitle",
+              "path": "components/constructiontest/components/ui/sheet.tsx",
+              "file": "components/constructiontest/components/shell/app-shell.tsx",
+              "at": 1596,
+              "props": [],
+              "cantDetach": "It can't be detached: it passes the rest of its props on."
+            }
+          },
+          {
+            "id": "c176",
+            "parentId": "c174",
+            "order": 1,
+            "kind": "text",
+            "name": "SheetDescription: Main navigation and project…",
+            "className": "text-foreground-muted sr-only",
+            "text": "Main navigation and project sections",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "p",
+            "usesComponent": {
+              "name": "SheetDescription",
+              "path": "components/constructiontest/components/ui/sheet.tsx",
+              "file": "components/constructiontest/components/shell/app-shell.tsx",
+              "at": 1662,
+              "props": [],
+              "cantDetach": "It can't be detached: it passes the rest of its props on."
+            }
+          },
+          {
+            "id": "c177",
+            "parentId": "c174",
+            "order": 2,
+            "kind": "frame",
+            "name": "SidebarNav",
+            "className": "flex h-full flex-col",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "usesComponent": {
+              "name": "SidebarNav",
+              "path": "components/constructiontest/components/shell/sidebar-nav.tsx",
+              "file": "components/constructiontest/components/shell/app-shell.tsx",
+              "at": 1766,
+              "props": [],
+              "cantDetach": "It can't be detached: it uses usePathname, useParams."
+            }
+          },
+          {
+            "id": "c178",
+            "parentId": "c177",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex h-topbar shrink-0 items-center px-5",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c179",
+            "parentId": "c178",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "rounded-sm focus-visible:focus-ring",
+            "text": null,
+            "attrs": [
+              {
+                "name": "href",
+                "value": "/projects"
+              },
+              {
+                "name": "aria-label",
+                "value": "Plumb — all projects"
+              }
+            ],
+            "figmaId": null,
+            "tag": "a",
+            "fromComponent": true
+          },
+          {
+            "id": "c180",
+            "parentId": "c179",
+            "order": 0,
+            "kind": "frame",
+            "name": "ProductLogo",
+            "className": "flex items-center gap-3",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "usesComponent": {
+              "name": "ProductLogo",
+              "path": "components/constructiontest/components/brand/logo.tsx",
+              "part": true,
+              "file": "components/constructiontest/components/shell/sidebar-nav.tsx",
+              "at": 1250,
+              "props": [],
+              "cantDetach": "It can't be detached: it uses “LogoMark”, written in its file."
+            },
+            "fromComponent": true
+          },
+          {
+            "id": "c181",
+            "parentId": "c180",
+            "order": 0,
+            "kind": "icon",
+            "name": "LogoMark",
+            "className": "shrink-0 size-9",
+            "text": null,
+            "attrs": [
+              {
+                "name": "viewBox",
+                "value": "0 0 64 64"
+              },
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<rect width=\"64\" height=\"64\" rx=\"10\" class=\"fill-primary\"></rect><rect x=\"12\" y=\"46\" width=\"40\" height=\"6\" rx=\"1\" class=\"fill-primary-foreground\"></rect><rect x=\"19\" y=\"39\" width=\"26\" height=\"5\" rx=\"1\" class=\"fill-primary-foreground\"></rect><rect x=\"30.75\" y=\"11\" width=\"2.5\" height=\"15\" class=\"fill-primary-foreground\"></rect><rect x=\"25\" y=\"9\" width=\"14\" height=\"3\" rx=\"1\" class=\"fill-primary-foreground\"></rect><path d=\"M25 26h14l-7 11z\" class=\"fill-accent stroke-primary-foreground [stroke-width:0] dark:[stroke-width:1.5]\" stroke-linejoin=\"round\"></path>",
+            "fromComponent": true
+          },
+          {
+            "id": "c182",
+            "parentId": "c180",
+            "order": 1,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex flex-col leading-none",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c183",
+            "parentId": "c182",
+            "order": 0,
+            "kind": "text",
+            "name": "Plumb",
+            "className": "font-display text-style-h3 leading-none font-bold text-foreground",
+            "text": "Plumb",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c184",
+            "parentId": "c182",
+            "order": 1,
+            "kind": "text",
+            "name": "by Plinthwork",
+            "className": "text-style-overline uppercase text-foreground-subtle",
+            "text": "by Plinthwork",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c185",
+            "parentId": "c177",
+            "order": 1,
+            "kind": "frame",
+            "name": "Nav",
+            "className": "flex flex-1 flex-col gap-6 overflow-y-auto px-3 py-4",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-label",
+                "value": "Main"
+              }
+            ],
+            "figmaId": null,
+            "tag": "nav",
+            "fromComponent": true
+          },
+          {
+            "id": "c186",
+            "parentId": "c185",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex flex-col gap-1",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c187",
+            "parentId": "c186",
+            "order": 0,
+            "kind": "text",
+            "name": "This project",
+            "className": "px-3 pb-1 text-style-overline uppercase text-foreground-subtle",
+            "text": "This project",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "p",
+            "fromComponent": true
+          },
+          {
+            "id": "c188",
+            "parentId": "c186",
+            "order": 1,
+            "kind": "frame",
+            "name": "List",
+            "className": "flex flex-col gap-1",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "ul",
+            "fromComponent": true
+          },
+          {
+            "id": "c189",
+            "parentId": "c188",
+            "order": 0,
+            "kind": "frame",
+            "name": "List item (repeated)",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "li",
+            "fromComponent": true
+          },
+          {
+            "id": "c190",
+            "parentId": "c189",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex min-h-control-md items-center gap-3 rounded-sm px-3 text-style-label transition-colors focus-visible:focus-ring [&_svg]:size-icon-md [&_svg]:shrink-0",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "a",
+            "fromComponent": true
+          },
+          {
+            "id": "c191",
+            "parentId": "c190",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: MessageSquareText",
+            "className": "w-[24px] h-[24px]",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\" />\n  <path d=\"M7 11h10\" />\n  <path d=\"M7 15h6\" />\n  <path d=\"M7 7h8\" /></g>",
+            "fromComponent": true
+          },
+          {
+            "id": "c192",
+            "parentId": "c190",
+            "order": 1,
+            "kind": "text",
+            "name": "Chat",
+            "className": "",
+            "text": "Chat",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c193",
+            "parentId": "c188",
+            "order": 1,
+            "kind": "frame",
+            "name": "List item (repeated)",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "li",
+            "fromComponent": true
+          },
+          {
+            "id": "c194",
+            "parentId": "c193",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex min-h-control-md items-center gap-3 rounded-sm px-3 text-style-label transition-colors focus-visible:focus-ring [&_svg]:size-icon-md [&_svg]:shrink-0",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "a",
+            "fromComponent": true
+          },
+          {
+            "id": "c195",
+            "parentId": "c194",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: Search",
+            "className": "w-[24px] h-[24px]",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m21 21-4.34-4.34\" />\n  <circle cx=\"11\" cy=\"11\" r=\"8\" /></g>",
+            "fromComponent": true
+          },
+          {
+            "id": "c196",
+            "parentId": "c194",
+            "order": 1,
+            "kind": "text",
+            "name": "Search",
+            "className": "",
+            "text": "Search",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c197",
+            "parentId": "c188",
+            "order": 2,
+            "kind": "frame",
+            "name": "List item (repeated)",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "li",
+            "fromComponent": true
+          },
+          {
+            "id": "c198",
+            "parentId": "c197",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex min-h-control-md items-center gap-3 rounded-sm px-3 text-style-label transition-colors focus-visible:focus-ring [&_svg]:size-icon-md [&_svg]:shrink-0",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "a",
+            "fromComponent": true
+          },
+          {
+            "id": "c199",
+            "parentId": "c198",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: FolderOpen",
+            "className": "w-[24px] h-[24px]",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2\" /></g>",
+            "fromComponent": true
+          },
+          {
+            "id": "c200",
+            "parentId": "c198",
+            "order": 1,
+            "kind": "text",
+            "name": "Documents",
+            "className": "",
+            "text": "Documents",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c201",
+            "parentId": "c188",
+            "order": 3,
+            "kind": "frame",
+            "name": "List item (repeated)",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "li",
+            "fromComponent": true
+          },
+          {
+            "id": "c202",
+            "parentId": "c201",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex min-h-control-md items-center gap-3 rounded-sm px-3 text-style-label transition-colors focus-visible:focus-ring [&_svg]:size-icon-md [&_svg]:shrink-0",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "a",
+            "fromComponent": true
+          },
+          {
+            "id": "c203",
+            "parentId": "c202",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: Brain",
+            "className": "w-[24px] h-[24px]",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 18V5\" />\n  <path d=\"M15 13a4.17 4.17 0 01-3-4 4.17 4.17 0 01-3 4\" />\n  <path d=\"M17.707 6.294A3 3 0 1012 5a3 3 0 10-5.707 1.294\" />\n  <path d=\"M17.996 5.125a4 4 0 012.526 5.77\" />\n  <path d=\"M18 18a4 4 0 002-7.465\" />\n  <path d=\"M19.967 17.482a4 4 0 11-7.967.517 4 4 0 11-7.967-.517\" />\n  <path d=\"M6 18a4 4 0 01-2-7.465\" />\n  <path d=\"M6.004 5.125a4 4 0 00-2.526 5.77\" /></g>",
+            "fromComponent": true
+          },
+          {
+            "id": "c204",
+            "parentId": "c202",
+            "order": 1,
+            "kind": "text",
+            "name": "Memory",
+            "className": "",
+            "text": "Memory",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c205",
+            "parentId": "c185",
+            "order": 1,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex flex-col gap-1",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c206",
+            "parentId": "c205",
+            "order": 0,
+            "kind": "text",
+            "name": "Workspace",
+            "className": "px-3 pb-1 text-style-overline uppercase text-foreground-subtle",
+            "text": "Workspace",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "p",
+            "fromComponent": true
+          },
+          {
+            "id": "c207",
+            "parentId": "c205",
+            "order": 1,
+            "kind": "frame",
+            "name": "List",
+            "className": "flex flex-col gap-1",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "ul",
+            "fromComponent": true
+          },
+          {
+            "id": "c208",
+            "parentId": "c207",
+            "order": 0,
+            "kind": "frame",
+            "name": "List item (repeated)",
+            "className": "",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "li",
+            "fromComponent": true
+          },
+          {
+            "id": "c209",
+            "parentId": "c208",
+            "order": 0,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "flex min-h-control-md items-center gap-3 rounded-sm px-3 transition-colors focus-visible:focus-ring [&_svg]:size-icon-md [&_svg]:shrink-0 bg-primary-subtle text-primary-subtle-foreground shadow-[inset_4px_0_0_var(--color-primary)]",
+            "text": null,
+            "attrs": [
+              {
+                "name": "href",
+                "value": "/projects"
+              },
+              {
+                "name": "aria-current",
+                "value": "page"
+              }
+            ],
+            "figmaId": null,
+            "tag": "a",
+            "fromComponent": true
+          },
+          {
+            "id": "c210",
+            "parentId": "c209",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: LayoutGrid",
+            "className": "w-[24px] h-[24px]",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"7\" height=\"7\" x=\"3\" y=\"3\" rx=\"1\" />\n  <rect width=\"7\" height=\"7\" x=\"14\" y=\"3\" rx=\"1\" />\n  <rect width=\"7\" height=\"7\" x=\"14\" y=\"14\" rx=\"1\" />\n  <rect width=\"7\" height=\"7\" x=\"3\" y=\"14\" rx=\"1\" /></g>",
+            "fromComponent": true
+          },
+          {
+            "id": "c211",
+            "parentId": "c209",
+            "order": 1,
+            "kind": "text",
+            "name": "All projects",
+            "className": "",
+            "text": "All projects",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c212",
+            "parentId": "c177",
+            "order": 2,
+            "kind": "frame",
+            "name": "Frame",
+            "className": "shrink-0 border-t-2 border-border p-4",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "fromComponent": true
+          },
+          {
+            "id": "c213",
+            "parentId": "c212",
+            "order": 0,
+            "kind": "frame",
+            "name": "MockModeBadge",
+            "className": "inline-flex w-fit shrink-0 items-center gap-1.5 whitespace-nowrap rounded-sm border-2 font-bold [&_svg]:shrink-0 border-transparent bg-warning-subtle h-6 px-1.5 text-style-caption [&_svg]:size-icon-xs mb-2",
+            "text": null,
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "usesComponent": {
+              "name": "MockModeBadge",
+              "path": "components/constructiontest/components/shell/mock-mode-badge.tsx",
+              "part": true,
+              "file": "components/constructiontest/components/shell/sidebar-nav.tsx",
+              "at": 2986,
+              "props": [],
+              "cantDetach": "It can't be detached: it uses useSyncExternalStore."
+            },
+            "fromComponent": true
+          },
+          {
+            "id": "c214",
+            "parentId": "c213",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: FlaskConical",
+            "className": "w-[24px] h-[24px]",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2\" />\n  <path d=\"M6.453 15h11.094\" />\n  <path d=\"M8.5 2h7\" /></g>",
+            "fromComponent": true
+          },
+          {
+            "id": "c215",
+            "parentId": "c213",
+            "order": 1,
+            "kind": "text",
+            "name": "Mock: Slow responses",
+            "className": "",
+            "text": "Mock: Slow responses",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "span",
+            "fromComponent": true
+          },
+          {
+            "id": "c216",
+            "parentId": "c212",
+            "order": 1,
+            "kind": "text",
+            "name": "Demo data · nothing leaves …",
+            "className": "text-style-caption text-foreground-subtle",
+            "text": "Demo data · nothing leaves your browser",
+            "attrs": [],
+            "figmaId": null,
+            "tag": "p",
+            "fromComponent": true
+          },
+          {
+            "id": "c217",
+            "parentId": "c174",
+            "order": 3,
+            "kind": "button",
+            "name": "SheetPrimitive.Close",
+            "className": "inline-flex shrink-0 items-center justify-center rounded-sm border-2 border-transparent transition-colors focus-visible:focus-ring disabled:pointer-events-none [&_svg]:pointer-events-none [&_svg]:shrink-0 bg-transparent text-foreground-muted hover:bg-surface-hover hover:text-foreground active:bg-surface-active disabled:text-foreground-disabled size-control-md [&_svg]:size-icon-md absolute top-2 right-2",
+            "text": "",
+            "attrs": [
+              {
+                "name": "aria-label",
+                "value": "Close panel"
+              }
+            ],
+            "figmaId": null
+          },
+          {
+            "id": "c218",
+            "parentId": "c217",
+            "order": 0,
+            "kind": "icon",
+            "name": "Icon: X",
+            "className": "w-[24px] h-[24px]",
+            "text": null,
+            "attrs": [
+              {
+                "name": "aria-hidden",
+                "value": "true"
+              },
+              {
+                "name": "viewBox",
+                "value": "0 0 24 24"
+              }
+            ],
+            "figmaId": null,
+            "svg": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 6 6 18\" />\n  <path d=\"m6 6 12 12\" /></g>"
+          }
+        ]
+      },
+      "code": {
+        "key": "drawerOpen@723",
+        "value": true
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "c_31762bf36e59",
+      "fromStateId": "default",
+      "fromNodeId": "c48",
+      "trigger": "click",
+      "toStateId": "state_74b2e0b33d87",
+      "fromCode": true
+    },
+    {
+      "id": "c_eeb6b77a7ebf",
+      "fromStateId": "state_74b2e0b33d87",
+      "fromNodeId": "c179",
+      "trigger": "click",
+      "toStateId": "default",
+      "fromCode": true
+    },
+    {
+      "id": "c_4c8e2bdf9b58",
+      "fromStateId": "state_74b2e0b33d87",
+      "fromNodeId": "c190",
+      "trigger": "click",
+      "toStateId": "default",
+      "fromCode": true
+    },
+    {
+      "id": "c_8b9d08b26a27",
+      "fromStateId": "state_74b2e0b33d87",
+      "fromNodeId": "c209",
+      "trigger": "click",
+      "toStateId": "default",
+      "fromCode": true
+    }
+  ]
+}

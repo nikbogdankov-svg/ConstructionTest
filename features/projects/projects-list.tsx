@@ -30,7 +30,7 @@ export function ProjectsList() {
         <div aria-busy="true" className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           <span className="sr-only">Loading projects…</span>
           {Array.from({ length: 3 }, (_, i) => (
-            <div key={i} aria-hidden className="flex flex-col gap-4 rounded-md border-2 border-border bg-surface p-5">
+            <div key={i} aria-hidden className="flex flex-col gap-4 rounded-none border-2 border-border bg-surface p-5">
               <div className="flex gap-3">
                 <Skeleton className="size-12 shrink-0" />
                 <div className="flex w-full flex-col gap-2">
@@ -75,7 +75,7 @@ export function ProjectsList() {
 function ProjectCard({ project }: { project: ProjectSummary }) {
   const status = PROJECT_STATUS_META[project.status];
   return (
-    <Card asChild interactive className="w-full gap-4 p-5">
+    <Card asChild interactive className="w-full gap-4 rounded-none p-5">
       <Link href={`/projects/${project.id}/documents`}>
         <div className="flex items-start gap-3">
           <Avatar name={project.name} initials={project.code} shape="square" size="lg" tone={project.accent} />
